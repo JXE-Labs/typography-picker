@@ -113,6 +113,19 @@ class TestTypographyPicker(unittest.TestCase):
             self.assertTrue(supports_weight(r["font"], 400))
             self.assertTrue(supports_weight(r["font"], 700))
 
+    def test_sibling_mono_and_branded_filter(self) -> None:
+        target, _ = resolve_mood("cool,restrained,grounded,trust", self.vocab)
+        monos = self.model.rank(target, role="mono", subsets=["latin"], require_tnum=True, require_inr=True, limit=10)
+        names = [m["font"]["family"] for m in monos]
+        self.assertNotIn("Ubuntu Mono", names)
+        self.assertNotIn("Reddit Mono", names)
+        self.assertNotIn("VT323", names)
+        if "B612" in self.by_name and "B612 Mono" in self.by_name:
+            picked, basis = self.model.pair_mono(self.by_name["Merriweather"], self.by_name["B612"], target, require_inr=True)
+            self.assertEqual(picked["family"], "B612 Mono")
+            self.assertEqual(basis, "sibling")
+        self.assertIn("pad_ridge", self.by_name["Merriweather"])
+
     def test_category_subset_and_lookup(self) -> None:
         target, _ = resolve_mood("neutral", self.vocab)
         monos = self.model.rank(target, category="MONOSPACE", require_tnum=True, limit=5)

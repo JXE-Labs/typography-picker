@@ -634,14 +634,17 @@ def main() -> int:
 
     for rec in entries:
         ok = _odonovan_key(rec["family"])
+        if weights:
+            ridge_pad = {
+                ax: round(max(-1.0, min(1.0, predict_linear(weights[ax], feature_vector(rec["geometry"], rec["category"], selected_mode[ax])))), 3)
+                for ax in axes
+            }
+            rec["pad_ridge"] = ridge_pad
         if ok in odon:
             rec["pad"] = odon[ok]
             rec["pad_source"] = "odonovan_2014"
         elif weights:
-            rec["pad"] = {
-                ax: round(max(-1.0, min(1.0, predict_linear(weights[ax], feature_vector(rec["geometry"], rec["category"], selected_mode[ax])))), 3)
-                for ax in axes
-            }
+            rec["pad"] = rec["pad_ridge"]
             rec["pad_source"] = "ridge_calibrated"
         else:
             hp = heuristic_pad_from_geometry(rec["geometry"], rec["category"])

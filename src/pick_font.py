@@ -295,7 +295,8 @@ def _run(argv: list[str] | None = None) -> int:
                 if p["body"]:
                     print("  B: " + _fmt_font(p["body"]) + f"  Δxh={p['body_xh_gap']:.3f}")
                 if p["mono"]:
-                    print("  M: " + _fmt_font(p["mono"]) + f"  wts={_fmt_weights(p['mono'])}")
+                    mb = f" [{p['mono_basis']}]" if p.get("mono_basis") else ""
+                    print("  M: " + _fmt_font(p["mono"]) + f"  wts={_fmt_weights(p['mono'])}{mb}")
             if mae_note and any(p["heading"]["pad_source"] == "ridge_calibrated" for p in res):
                 print(f"\n{mae_note}")
         return 0

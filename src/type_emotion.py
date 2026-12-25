@@ -29,7 +29,31 @@ from typing import Any
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 MOOD_VOCAB_PATH = os.path.join(DATA_DIR, "mood_vocab.json")
 
-GENERIC_DEFAULTS = {"roboto", "open sans", "lato", "poppins", "montserrat"}
+GENERIC_DEFAULTS = {
+    "roboto",
+    "open sans",
+    "lato",
+    "poppins",
+    "montserrat",
+    # OS / vendor-branded or retro-novelty faces (available via --include-common)
+    "ubuntu",
+    "ubuntu mono",
+    "ubuntu sans",
+    "ubuntu sans mono",
+    "ubuntu condensed",
+    "reddit mono",
+    "reddit sans",
+    "reddit sans condensed",
+    "intel one mono",
+    "geist",
+    "geist mono",
+    "vt323",
+    "press start 2p",
+    "silkscreen",
+    "courier prime",
+    "pixelify sans",
+    "comic neue",
+}
 AXES = ("pleasure", "arousal", "dominance", "sharpness")
 
 
@@ -248,6 +272,21 @@ class TypeEmotionModel:
         p = entry["pad"]
         return MoodVector(p["pleasure"], p["arousal"], p["dominance"], p["sharpness"])
 
+    @staticmethod
+    def _rank_vec(entry: dict[str, Any]) -> MoodVector:
+        # Use uniform ridge scale when ranking across mixed odonovan/ridge entries
+        # to avoid shrinkage variance bias letting direct ratings hijack top slots.
+        p = entry.get("pad_ridge") or entry["pad"]
+        return MoodVector(p["pleasure"], p["arousal"], p["dominance"], p["sharpness"])
+
+    @staticmethod
+    def _family_stem(family: str) -> str:
+        low = family.strip().lower()
+        for suffix in (" sans", " serif", " text", " display", " condensed", " pro", " mono", " code"):
+            if low.endswith(suffix):
+                return low[: -len(suffix)].strip()
+        return low
+
     def _eligible(
         self,
         entry: dict[str, Any],
@@ -338,7 +377,7 @@ class TypeEmotionModel:
             ):
                 continue
             vec = self._vec(entry)
-            d = pad_distance(vec, target)
+            d = pad_distance(self._rank_vec(entry), target)
             scored.append({
                 "score": similarity_score(d),
                 "distance": round(d, 3),
@@ -448,6 +487,52 @@ class TypeEmotionModel:
             r.pop("_sort", None)
         return ranked[:limit]
 
+    def pair_mono(
+        self,
+        heading: dict[str, Any],
+        body: dict[str, Any] | None,
+        target: MoodVector,
+        exclude_families: list[str] | None = None,
+        subsets: list[str] | None = None,
+        max_kb: float | None = None,
+        require_inr: bool = False,
+        require_weights: list[int] | None = None,
+        include_common: bool = False,
+    ) -> tuple[dict[str, Any] | None, str | None]:
+        """Pick a monospace font harmonized with the pair (sibling superfamily first)."""
+        ref = body or heading
+        ref_xh = ref["geometry"]["x_height_ratio"]
+        stems = {self._family_stem(ref["family"]), self._family_stem(heading["family"])}
+        candidates = []
+        for entry in self.fonts:
+            # Allow explicit sibling mono even when vendor-branded (e.g. Geist -> Geist Mono).
+            is_sibling = (
+                entry.get("category") == "MONOSPACE"
+                and self._family_stem(entry["family"]) in stems
+                and len(self._family_stem(entry["family"])) >= 3
+            )
+            if not self._eligible(
+                entry,
+                role="mono",
+                exclude_families=exclude_families,
+                subsets=subsets,
+                max_kb=max_kb,
+                require_tnum=True,
+                require_inr=require_inr,
+                require_weights=require_weights,
+                include_common=include_common or is_sibling,
+            ):
+                continue
+            xh_gap = abs(ref_xh - entry["geometry"]["x_height_ratio"])
+            mood_d = pad_distance(self._rank_vec(entry), target)
+            # Strongly prefer exact sibling superfamily, otherwise match x-height first.
+            total_d = (-2.0 if is_sibling else 0.0) + xh_gap * 6.0 + mood_d * 0.35
+            candidates.append((total_d, entry, "sibling" if is_sibling else "x_height"))
+        if not candidates:
+            return None, None
+        candidates.sort(key=lambda x: x[0])
+        return candidates[0][1], candidates[0][2]
+
     def pick_pairs(
         self,
         target: MoodVector,
@@ -475,19 +560,6 @@ class TypeEmotionModel:
             include_common=include_common,
             limit=limit,
         )
-        monos = self.rank(
-            target,
-            role="mono",
-            exclude_families=exclude_families,
-            subsets=subsets,
-            max_kb=max_kb,
-            require_tnum=True,
-            require_inr=require_inr,
-            require_weights=require_weights,
-            include_common=True,
-            limit=1,
-        )
-        mono_pick = monos[0]["font"] if monos else None
         out = []
         for h in headings:
             bodies = self.pair_body(
@@ -503,6 +575,17 @@ class TypeEmotionModel:
                 limit=1,
             )
             body_pick = bodies[0]["font"] if bodies else None
+            mono_pick, mono_basis = self.pair_mono(
+                h["font"],
+                body_pick,
+                target,
+                exclude_families=exclude_families,
+                subsets=subsets,
+                max_kb=max_kb,
+                require_inr=require_inr,
+                require_weights=require_weights,
+                include_common=include_common,
+            )
             total_kb = round(
                 h["font"].get("woff2_latin_kb", 0.0)
                 + (body_pick.get("woff2_latin_kb", 0.0) if body_pick else 0.0),
@@ -516,6 +599,7 @@ class TypeEmotionModel:
                 "body_xh_gap": bodies[0]["xh_gap"] if bodies else None,
                 "contrast_basis": bodies[0]["contrast_basis"] if bodies else None,
                 "mono": mono_pick,
+                "mono_basis": mono_basis,
                 "est_pair_woff2_kb": total_kb,
             })
         return out
