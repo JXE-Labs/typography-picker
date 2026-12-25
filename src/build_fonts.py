@@ -125,6 +125,7 @@ def _parse_metadata_pb(text: str) -> dict[str, Any]:
     name_m = re.search(r'^name:\s*"([^"]+)"', text, re.M)
     cat_m = re.search(r'^category:\s*"([^"]+)"', text, re.M)
     lic_m = re.search(r'^license:\s*"([^"]+)"', text, re.M)
+    ps_m = re.search(r'^primary_script:\s*"([^"]+)"', text, re.M)
     subsets = re.findall(r'^subsets:\s*"([^"]+)"', text, re.M)
     axes = re.findall(r'axes\s*\{[^}]*tag:\s*"([^"]+)"', text, re.S)
     fonts = []
@@ -142,6 +143,7 @@ def _parse_metadata_pb(text: str) -> dict[str, Any]:
         "name": name_m.group(1) if name_m else "",
         "category": cat_m.group(1) if cat_m else "SANS_SERIF",
         "license": lic_m.group(1) if lic_m else "OFL",
+        "primary_script": ps_m.group(1) if ps_m else "Latn",
         "subsets": sorted(set(subsets)),
         "axes": sorted(set(axes)),
         "fonts": fonts,
@@ -522,6 +524,7 @@ def _process_candidate(lic_dir: str, slug: str, meta_path: str | None) -> tuple[
             "license_dir": lic_dir,
             "license": meta["license"],
             "category": cat,
+            "primary_script": meta["primary_script"],
             "subsets": meta["subsets"],
             "axes": meta["axes"],
             "font_file": reg["filename"],

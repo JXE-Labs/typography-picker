@@ -161,6 +161,7 @@ def _run(argv: list[str] | None = None) -> int:
     ap.add_argument("--exclude-category", action="append", default=[], help="Ban category (repeatable/CSV).")
     ap.add_argument("--exclude-family", action="append", default=[], help="Ban family name/slug (repeatable/CSV).")
     ap.add_argument("--subset", action="append", default=[], help="Require script subset (repeatable).")
+    ap.add_argument("--script", type=str, default="Latn", help="Primary script ISO code (default: Latn; use 'any' to disable).")
     ap.add_argument("--max-kb", type=float, help="Max latin+₹ woff2 size in KB.")
     ap.add_argument("--pair", action="store_true", help="Return Heading + Body + Mono pairs.")
     ap.add_argument("--single-family", action="store_true", help="Return self-sufficient 1-family systems (400+700).")
@@ -212,7 +213,7 @@ def _run(argv: list[str] | None = None) -> int:
             print(json.dumps(entry, indent=2))
         else:
             print(_fmt_font(entry))
-            print(f"  license: {entry['license']} | weights: {_fmt_weights(entry)} | italic: {entry.get('has_italic', False)} | axes: {', '.join(entry['axes']) or 'static'}")
+            print(f"  license: {entry['license']} | script: {entry.get('primary_script', 'Latn')} | weights: {_fmt_weights(entry)} | italic: {entry.get('has_italic', False)} | axes: {', '.join(entry['axes']) or 'static'}")
             print(f"  subsets: {', '.join(entry['subsets'])}")
         return 0
 
@@ -232,6 +233,7 @@ def _run(argv: list[str] | None = None) -> int:
             exclude_categories=excl_cats,
             exclude_families=excl_fams,
             subsets=args.subset or None,
+            primary_script=args.script,
             max_kb=args.max_kb,
             require_tnum=args.require_tnum,
             require_inr=args.require_inr,
@@ -255,6 +257,7 @@ def _run(argv: list[str] | None = None) -> int:
             exclude_categories=excl_cats,
             exclude_families=excl_fams,
             subsets=args.subset or None,
+            primary_script=args.script,
             max_kb=args.max_kb,
             require_tnum=args.require_tnum,
             require_inr=args.require_inr,
@@ -277,6 +280,7 @@ def _run(argv: list[str] | None = None) -> int:
             exclude_categories=excl_cats,
             exclude_families=excl_fams,
             subsets=args.subset or None,
+            primary_script=args.script,
             max_kb=args.max_kb,
             require_tnum=args.require_tnum,
             require_inr=args.require_inr,

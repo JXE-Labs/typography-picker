@@ -125,6 +125,14 @@ class TestTypographyPicker(unittest.TestCase):
             self.assertEqual(picked["family"], "B612 Mono")
             self.assertEqual(basis, "sibling")
         self.assertIn("pad_ridge", self.by_name["Merriweather"])
+        # Default Latn primary_script filter blocks non-Latin script-first faces.
+        pairs = self.model.pick_pairs(target, require_inr=True, limit=5)
+        for p in pairs:
+            self.assertEqual(p["heading"].get("primary_script", "Latn"), "Latn")
+            if p["body"]:
+                self.assertEqual(p["body"].get("primary_script", "Latn"), "Latn")
+            if p["mono"]:
+                self.assertEqual(p["mono"].get("primary_script", "Latn"), "Latn")
 
     def test_category_subset_and_lookup(self) -> None:
         target, _ = resolve_mood("neutral", self.vocab)

@@ -50,6 +50,7 @@ uv run --directory <path/to/typography-picker> python src/pick_font.py --mood "w
 | `--exclude-category` | `[]` | Ban category (repeatable/CSV, e.g. `--exclude-category SANS_SERIF`). |
 | `--exclude-family` | `[]` | Ban family name or slug (repeatable/CSV, anti-clone filter). |
 | `--subset` | `[]` | Require script subset (repeatable, e.g. `--subset devanagari`). |
+| `--script` | `Latn` | Primary script ISO code from `METADATA.pb` (`Latn` default filters out `633` non-Latin script-first faces; auto-unlocked for non-Latin `--subset`, or pass `--script any`). |
 | `--max-kb` | none | Max `woff2_latin_kb` per family. |
 | `--pair` | off | Return Heading + Body + Mono pairings with `Δxh`, `contrast_basis`, `heading_delta`, and `est_pair_woff2_kb`. |
 | `--single-family` | off | Return self-sufficient 1-family systems covering `400` + `700` (prefers `wdth` variable fonts). |

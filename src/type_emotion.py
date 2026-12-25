@@ -55,6 +55,18 @@ GENERIC_DEFAULTS = {
     "comic neue",
 }
 AXES = ("pleasure", "arousal", "dominance", "sharpness")
+LATIN_SUBSETS = {"latin", "latin-ext", "menu", "vietnamese"}
+
+
+def _effective_script(primary_script: str | None, subsets: list[str] | None) -> str | None:
+    """Default to Latn unless caller explicitly asks for a non-Latin subset or 'any'."""
+    if primary_script and primary_script.lower() == "any":
+        return None
+    if primary_script and primary_script.lower() != "latn":
+        return primary_script
+    if subsets and any(s.lower() not in LATIN_SUBSETS for s in subsets):
+        return None
+    return primary_script or "Latn"
 
 
 @dataclass(frozen=True)
@@ -295,6 +307,7 @@ class TypeEmotionModel:
         exclude_categories: list[str] | None = None,
         exclude_families: list[str] | None = None,
         subsets: list[str] | None = None,
+        primary_script: str | None = "Latn",
         max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
@@ -316,6 +329,9 @@ class TypeEmotionModel:
             have = {s.lower() for s in entry.get("subsets", [])}
             if any(s.lower() not in have for s in subsets):
                 return False
+        want_script = _effective_script(primary_script, subsets)
+        if want_script and entry.get("primary_script", "Latn").lower() != want_script.lower():
+            return False
         if max_kb is not None and entry.get("woff2_latin_kb", 0.0) > max_kb:
             return False
         if require_tnum and not entry.get("has_tnum"):
@@ -353,6 +369,7 @@ class TypeEmotionModel:
         exclude_categories: list[str] | None = None,
         exclude_families: list[str] | None = None,
         subsets: list[str] | None = None,
+        primary_script: str | None = "Latn",
         max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
@@ -369,6 +386,7 @@ class TypeEmotionModel:
                 exclude_categories=exclude_categories,
                 exclude_families=exclude_families,
                 subsets=subsets,
+                primary_script=primary_script,
                 max_kb=max_kb,
                 require_tnum=require_tnum,
                 require_inr=require_inr,
@@ -393,6 +411,7 @@ class TypeEmotionModel:
         exclude_categories: list[str] | None = None,
         exclude_families: list[str] | None = None,
         subsets: list[str] | None = None,
+        primary_script: str | None = "Latn",
         max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
@@ -414,6 +433,7 @@ class TypeEmotionModel:
                 exclude_categories=exclude_categories,
                 exclude_families=exclude_families,
                 subsets=subsets,
+                primary_script=primary_script,
                 max_kb=max_kb,
                 require_tnum=require_tnum,
                 require_inr=require_inr,
@@ -455,6 +475,7 @@ class TypeEmotionModel:
         exclude_categories: list[str] | None = None,
         exclude_families: list[str] | None = None,
         subsets: list[str] | None = None,
+        primary_script: str | None = "Latn",
         max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
@@ -471,6 +492,7 @@ class TypeEmotionModel:
             exclude_categories=exclude_categories,
             exclude_families=exclude_families,
             subsets=subsets,
+            primary_script=primary_script,
             max_kb=max_kb,
             require_tnum=require_tnum,
             require_inr=require_inr,
@@ -494,6 +516,7 @@ class TypeEmotionModel:
         target: MoodVector,
         exclude_families: list[str] | None = None,
         subsets: list[str] | None = None,
+        primary_script: str | None = "Latn",
         max_kb: float | None = None,
         require_inr: bool = False,
         require_weights: list[int] | None = None,
@@ -516,6 +539,7 @@ class TypeEmotionModel:
                 role="mono",
                 exclude_families=exclude_families,
                 subsets=subsets,
+                primary_script=primary_script,
                 max_kb=max_kb,
                 require_tnum=True,
                 require_inr=require_inr,
@@ -540,6 +564,7 @@ class TypeEmotionModel:
         exclude_categories: list[str] | None = None,
         exclude_families: list[str] | None = None,
         subsets: list[str] | None = None,
+        primary_script: str | None = "Latn",
         max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
@@ -554,6 +579,7 @@ class TypeEmotionModel:
             exclude_categories=exclude_categories,
             exclude_families=exclude_families,
             subsets=subsets,
+            primary_script=primary_script,
             max_kb=max_kb,
             require_inr=require_inr,
             require_weights=require_weights,
@@ -567,6 +593,7 @@ class TypeEmotionModel:
                 exclude_categories=exclude_categories,
                 exclude_families=exclude_families,
                 subsets=subsets,
+                primary_script=primary_script,
                 max_kb=max_kb,
                 require_tnum=require_tnum,
                 require_inr=require_inr,
@@ -581,6 +608,7 @@ class TypeEmotionModel:
                 target,
                 exclude_families=exclude_families,
                 subsets=subsets,
+                primary_script=primary_script,
                 max_kb=max_kb,
                 require_inr=require_inr,
                 require_weights=require_weights,
