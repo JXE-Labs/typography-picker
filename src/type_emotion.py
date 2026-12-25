@@ -210,11 +210,22 @@ class TypeEmotionModel:
         self,
         entry: dict[str, Any],
         role: str | None = None,
+        category: str | None = None,
+        subsets: list[str] | None = None,
+        max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
         include_common: bool = False,
     ) -> bool:
         if not include_common and entry.get("is_generic_default"):
+            return False
+        if category and entry.get("category", "").upper() != category.upper():
+            return False
+        if subsets:
+            have = {s.lower() for s in entry.get("subsets", [])}
+            if any(s.lower() not in have for s in subsets):
+                return False
+        if max_kb is not None and entry.get("woff2_latin_kb", 0.0) > max_kb:
             return False
         if require_tnum and not entry.get("has_tnum"):
             return False
@@ -234,10 +245,20 @@ class TypeEmotionModel:
                 return False
         return True
 
+    def get_font(self, name: str) -> dict[str, Any]:
+        needle = name.strip().lower()
+        for entry in self.fonts:
+            if entry["family"].lower() == needle or entry.get("slug", "").lower() == needle:
+                return entry
+        raise ValueError(f"Font not found in fonts.json: {name!r}")
+
     def rank(
         self,
         target: MoodVector,
         role: str | None = None,
+        category: str | None = None,
+        subsets: list[str] | None = None,
+        max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
         include_common: bool = False,
@@ -245,7 +266,9 @@ class TypeEmotionModel:
     ) -> list[dict[str, Any]]:
         scored = []
         for entry in self.fonts:
-            if not self._eligible(entry, role, require_tnum, require_inr, include_common):
+            if not self._eligible(
+                entry, role, category, subsets, max_kb, require_tnum, require_inr, include_common
+            ):
                 continue
             d = pad_distance(self._vec(entry), target)
             scored.append({"score": similarity_score(d), "distance": round(d, 3), "font": entry})
@@ -255,6 +278,8 @@ class TypeEmotionModel:
     def pair_body(
         self,
         heading: dict[str, Any],
+        subsets: list[str] | None = None,
+        max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
         include_common: bool = False,
@@ -273,7 +298,9 @@ class TypeEmotionModel:
         for entry in self.fonts:
             if entry["family"] == heading["family"]:
                 continue
-            if not self._eligible(entry, "body", require_tnum, require_inr, include_common):
+            if not self._eligible(
+                entry, "body", None, subsets, max_kb, require_tnum, require_inr, include_common
+            ):
                 continue
             b_xh = entry["geometry"]["x_height_ratio"]
             xh_gap = abs(h_xh - b_xh)
@@ -297,22 +324,41 @@ class TypeEmotionModel:
     def pick_pairs(
         self,
         target: MoodVector,
+        category: str | None = None,
+        subsets: list[str] | None = None,
+        max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
         include_common: bool = False,
         limit: int = 5,
     ) -> list[dict[str, Any]]:
         headings = self.rank(
-            target, role="heading", require_inr=require_inr, include_common=include_common, limit=limit
+            target,
+            role="heading",
+            category=category,
+            subsets=subsets,
+            max_kb=max_kb,
+            require_inr=require_inr,
+            include_common=include_common,
+            limit=limit,
         )
         monos = self.rank(
-            target, role="mono", require_tnum=True, require_inr=require_inr, include_common=True, limit=1
+            target,
+            role="mono",
+            subsets=subsets,
+            max_kb=max_kb,
+            require_tnum=True,
+            require_inr=require_inr,
+            include_common=True,
+            limit=1,
         )
         mono_pick = monos[0]["font"] if monos else None
         out = []
         for h in headings:
             bodies = self.pair_body(
                 h["font"],
+                subsets=subsets,
+                max_kb=max_kb,
                 require_tnum=require_tnum,
                 require_inr=require_inr,
                 include_common=include_common,

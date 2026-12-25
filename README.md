@@ -42,11 +42,13 @@ Empirical Google Fonts selector and pairing engine mapping the **same `27` canon
 ## Usage (Zero Runtime Deps)
 
 ```sh
-python3 src/pick_font.py --list-moods
-python3 src/pick_font.py --mood "cool,restrained,grounded,trust" --pair --require-inr --limit 3
-python3 src/pick_font.py --mood "warm,inviting,soft" --pair --require-inr --limit 3
+python3 src/pick_font.py --list-moods [--json]
+python3 src/pick_font.py --info "Space Grotesk"
+python3 src/pick_font.py --mood "cool,restrained,grounded,trust" --pair --require-inr --max-kb 100 --limit 3
+python3 src/pick_font.py --mood "warm,inviting,soft" --subset devanagari --role body --limit 5
 python3 src/pick_font.py --mood "pad=0.29,-0.22,0.35" --role heading --limit 5 --json
 python3 src/pick_font.py --pair-with "Fraunces" --role body --require-tnum --require-inr
+uv run python src/pick_font.py --export-woff2 "Plus Jakarta Sans" --out ./dist-fonts
 ```
 
 Generic defaults (`Roboto`, `Open Sans`, `Lato`, `Poppins`, `Montserrat`) are kept as calibration anchors (`is_generic_default: true`) and hidden unless `--include-common` is passed.

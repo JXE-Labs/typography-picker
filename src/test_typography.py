@@ -64,16 +64,33 @@ class TestTypographyPicker(unittest.TestCase):
 
     def test_pairing_and_filters(self) -> None:
         target, _ = resolve_mood("cool,restrained,grounded,trust", self.vocab)
-        pairs = self.model.pick_pairs(target, require_inr=True, limit=3)
-        self.assertEqual(len(pairs), 3)
+        pairs = self.model.pick_pairs(target, max_kb=100.0, require_inr=True, limit=3)
+        self.assertGreaterEqual(len(pairs), 1)
         for p in pairs:
             self.assertTrue(p["heading"]["has_inr"])
+            self.assertLessEqual(p["heading"]["woff2_latin_kb"], 100.0)
             self.assertFalse(p["heading"]["is_generic_default"])
             if p["body"]:
                 self.assertNotEqual(p["body"]["family"], p["heading"]["family"])
                 self.assertTrue(p["body"]["has_inr"])
+                self.assertLessEqual(p["body"]["woff2_latin_kb"], 100.0)
             if p["mono"]:
                 self.assertTrue(p["mono"]["has_tnum"])
+
+    def test_category_subset_and_lookup(self) -> None:
+        target, _ = resolve_mood("neutral", self.vocab)
+        monos = self.model.rank(target, category="MONOSPACE", require_tnum=True, limit=5)
+        self.assertGreater(len(monos), 0)
+        for m in monos:
+            self.assertEqual(m["font"]["category"], "MONOSPACE")
+        deva = self.model.rank(target, subsets=["devanagari"], limit=5)
+        self.assertGreater(len(deva), 0)
+        for d in deva:
+            self.assertIn("devanagari", d["font"]["subsets"])
+        entry = self.model.get_font("Inter")
+        self.assertEqual(entry["family"], "Inter")
+        with self.assertRaises(ValueError):
+            self.model.get_font("DefinitelyNotARealFont")
 
 
 if __name__ == "__main__":

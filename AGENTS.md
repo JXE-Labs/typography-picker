@@ -40,9 +40,14 @@ uv run --directory <path/to/typography-picker> python src/pick_font.py --mood "w
 
 | Flag | Default | Purpose |
 | --- | --- | --- |
-| `--list-moods` | off | Print all 27 canonical `PAD + SHARP` terms and exit `0`. |
+| `--list-moods` | off | Print all 27 canonical `PAD + SHARP` terms and exit `0` (supports `--json`). |
+| `--info` | none | Inspect one font's full measured record (supports `--json`). |
+| `--export-woff2` | none | Subset font to `latin + ₹` `.woff2` + emit `@font-face` CSS (`--out <dir>`; requires `--extra build`). |
 | `--mood` | `neutral` | Comma/`+`-separated canonical terms (repeat to weight) **or** raw `pad=P,A,D`. |
 | `--role` | none | Filter single-font ranking: `heading` / `body` / `mono`. |
+| `--category` | none | Filter `SANS_SERIF` / `SERIF` / `DISPLAY` / `HANDWRITING` / `MONOSPACE`. |
+| `--subset` | `[]` | Require script subset (repeatable, e.g. `--subset devanagari`). |
+| `--max-kb` | none | Max `woff2_latin_kb` per family. |
 | `--pair` | off | Return Heading + Body + Mono pairings with `Δxh` and `est_pair_woff2_kb`. |
 | `--pair-with` | none | Find calm, x-height-matched body fonts for an existing heading family. |
 | `--require-tnum` | off | Require tabular numerals (`GSUB` `tnum` **or** uniform `0–9` advance widths). |
@@ -50,6 +55,8 @@ uv run --directory <path/to/typography-picker> python src/pick_font.py --mood "w
 | `--include-common` | off | Include generic defaults (`Roboto`, `Open Sans`, `Lato`, `Poppins`, `Montserrat`). |
 | `--limit` | `5` | Max results. |
 | `--json` | off | Machine-readable JSON output. |
+
+**Exit codes:** `0` success · `2` invalid mood/font/args/build-extra/IO error (`error: ...` on `stderr`).
 
 ## 4. Library API
 
