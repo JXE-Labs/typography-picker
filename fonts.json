@@ -1,0 +1,5740 @@
+{
+  "meta": {
+    "count": 153,
+    "odonovan_overlap": 31,
+    "cv_report": {
+      "pleasure": {
+        "r2_cv": 0.318,
+        "mae_cv": 0.249
+      },
+      "arousal": {
+        "r2_cv": 0.079,
+        "mae_cv": 0.362
+      },
+      "dominance": {
+        "r2_cv": 0.14,
+        "mae_cv": 0.304
+      },
+      "sharpness": {
+        "r2_cv": 0.33,
+        "mae_cv": 0.303
+      }
+    },
+    "missed": [
+      "Ubuntu",
+      "Ubuntu Mono"
+    ]
+  },
+  "fonts": [
+    {
+      "family": "Inter",
+      "slug": "inter",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "opsz",
+        "wght"
+      ],
+      "font_file": "Inter[opsz,wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 123.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.546,
+        "width_ratio": 0.536,
+        "curve_ratio": 0.513,
+        "stroke_contrast": 1.08,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.042,
+        "arousal": -0.268,
+        "dominance": 0.01,
+        "sharpness": -0.19
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "DM Sans",
+      "slug": "dmsans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "opsz",
+        "wght"
+      ],
+      "font_file": "DMSans[opsz,wght].ttf",
+      "weight_min": 100,
+      "weight_max": 1000,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 136.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.526,
+        "width_ratio": 0.527,
+        "curve_ratio": 0.535,
+        "stroke_contrast": 1.16,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.057,
+        "arousal": -0.25,
+        "dominance": 0.013,
+        "sharpness": -0.187
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Plus Jakarta Sans",
+      "slug": "plusjakartasans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "PlusJakartaSans[wght].ttf",
+      "weight_min": 200,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 49.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.536,
+        "width_ratio": 0.54,
+        "curve_ratio": 0.493,
+        "stroke_contrast": 1.07,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.038,
+        "arousal": -0.273,
+        "dominance": 0.011,
+        "sharpness": -0.187
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Manrope",
+      "slug": "manrope",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Manrope[wght].ttf",
+      "weight_min": 200,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 56.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.54,
+        "width_ratio": 0.503,
+        "curve_ratio": 0.542,
+        "stroke_contrast": 1.07,
+        "default_weight": 200
+      },
+      "pad": {
+        "pleasure": -0.011,
+        "arousal": -0.328,
+        "dominance": -0.093,
+        "sharpness": -0.256
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Work Sans",
+      "slug": "worksans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "WorkSans[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 87.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.548,
+        "curve_ratio": 0.544,
+        "stroke_contrast": 1.12,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.055,
+        "arousal": -0.251,
+        "dominance": 0.006,
+        "sharpness": -0.192
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "IBM Plex Sans",
+      "slug": "ibmplexsans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wdth",
+        "wght"
+      ],
+      "font_file": "IBMPlexSans[wdth,wght].ttf",
+      "weight_min": 100,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 122.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.516,
+        "width_ratio": 0.505,
+        "curve_ratio": 0.48,
+        "stroke_contrast": 1.2,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.054,
+        "arousal": -0.255,
+        "dominance": 0.02,
+        "sharpness": -0.177
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Instrument Sans",
+      "slug": "instrumentsans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wdth",
+        "wght"
+      ],
+      "font_file": "InstrumentSans[wdth,wght].ttf",
+      "weight_min": 400,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 104.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.51,
+        "width_ratio": 0.525,
+        "curve_ratio": 0.51,
+        "stroke_contrast": 1.14,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.052,
+        "arousal": -0.257,
+        "dominance": 0.012,
+        "sharpness": -0.186
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Albert Sans",
+      "slug": "albertsans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "AlbertSans[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 63.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.515,
+        "curve_ratio": 0.556,
+        "stroke_contrast": 1.17,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.064,
+        "arousal": -0.242,
+        "dominance": 0.007,
+        "sharpness": -0.192
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Public Sans",
+      "slug": "publicsans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "PublicSans[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 48.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.517,
+        "width_ratio": 0.513,
+        "curve_ratio": 0.569,
+        "stroke_contrast": 1.07,
+        "default_weight": 100
+      },
+      "pad": {
+        "pleasure": -0.035,
+        "arousal": -0.352,
+        "dominance": -0.146,
+        "sharpness": -0.289
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Archivo",
+      "slug": "archivo",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wdth",
+        "wght"
+      ],
+      "font_file": "Archivo[wdth,wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 179.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.526,
+        "width_ratio": 0.52,
+        "curve_ratio": 0.577,
+        "stroke_contrast": 1.21,
+        "default_weight": 600
+      },
+      "pad": {
+        "pleasure": 0.13,
+        "arousal": -0.17,
+        "dominance": 0.107,
+        "sharpness": -0.134
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "slug": "hankengrotesk",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "HankenGrotesk[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 62.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.493,
+        "width_ratio": 0.504,
+        "curve_ratio": 0.561,
+        "stroke_contrast": 1.05,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.052,
+        "arousal": -0.257,
+        "dominance": -0.007,
+        "sharpness": -0.206
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Schibsted Grotesk",
+      "slug": "schibstedgrotesk",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "SchibstedGrotesk[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 88.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.527,
+        "width_ratio": 0.526,
+        "curve_ratio": 0.516,
+        "stroke_contrast": 1.32,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.071,
+        "arousal": -0.233,
+        "dominance": 0.029,
+        "sharpness": -0.17
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Onest",
+      "slug": "onest",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "math",
+        "menu",
+        "symbols",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Onest[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 48.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.527,
+        "width_ratio": 0.527,
+        "curve_ratio": 0.568,
+        "stroke_contrast": 1.11,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.057,
+        "arousal": -0.25,
+        "dominance": 0.004,
+        "sharpness": -0.198
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Wix Madefor Text",
+      "slug": "wixmadefortext",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "WixMadeforText[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 800,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 52.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.492,
+        "width_ratio": 0.529,
+        "curve_ratio": 0.504,
+        "stroke_contrast": 1.15,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.053,
+        "arousal": -0.254,
+        "dominance": 0.012,
+        "sharpness": -0.184
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Golos Text",
+      "slug": "golostext",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "GolosText[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 70.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.53,
+        "width_ratio": 0.545,
+        "curve_ratio": 0.518,
+        "stroke_contrast": 1.19,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.057,
+        "arousal": -0.25,
+        "dominance": 0.019,
+        "sharpness": -0.18
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Rethink Sans",
+      "slug": "rethinksans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "RethinkSans[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 68.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.496,
+        "width_ratio": 0.521,
+        "curve_ratio": 0.593,
+        "stroke_contrast": 1.16,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.07,
+        "arousal": -0.235,
+        "dominance": 0.001,
+        "sharpness": -0.199
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Geist",
+      "slug": "geist",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Geist[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 57.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.53,
+        "width_ratio": 0.534,
+        "curve_ratio": 0.532,
+        "stroke_contrast": 1.07,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.046,
+        "arousal": -0.264,
+        "dominance": 0.005,
+        "sharpness": -0.195
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Inter Tight",
+      "slug": "intertight",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "InterTight[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 79.8,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.546,
+        "width_ratio": 0.486,
+        "curve_ratio": 0.493,
+        "stroke_contrast": 1.07,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.04,
+        "arousal": -0.274,
+        "dominance": 0.008,
+        "sharpness": -0.192
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Space Grotesk",
+      "slug": "spacegrotesk",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "SpaceGrotesk[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 45.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.486,
+        "width_ratio": 0.555,
+        "curve_ratio": 0.444,
+        "stroke_contrast": 1.1,
+        "default_weight": 300
+      },
+      "pad": {
+        "pleasure": 0.007,
+        "arousal": -0.306,
+        "dominance": -0.031,
+        "sharpness": -0.205
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Outfit",
+      "slug": "outfit",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Outfit[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 59.8,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.46,
+        "width_ratio": 0.493,
+        "curve_ratio": 0.5,
+        "stroke_contrast": 1.1,
+        "default_weight": 100
+      },
+      "pad": {
+        "pleasure": -0.039,
+        "arousal": -0.356,
+        "dominance": -0.141,
+        "sharpness": -0.278
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Sora",
+      "slug": "sora",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Sora[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 53.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.534,
+        "width_ratio": 0.577,
+        "curve_ratio": 0.467,
+        "stroke_contrast": 1.11,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.037,
+        "arousal": -0.273,
+        "dominance": 0.021,
+        "sharpness": -0.175
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Urbanist",
+      "slug": "urbanist",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Urbanist[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 47.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.505,
+        "curve_ratio": 0.553,
+        "stroke_contrast": 1.0,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.044,
+        "arousal": -0.267,
+        "dominance": -0.01,
+        "sharpness": -0.209
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Jost",
+      "slug": "jost",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Jost[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 49.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.46,
+        "width_ratio": 0.466,
+        "curve_ratio": 0.578,
+        "stroke_contrast": 1.06,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.06,
+        "arousal": -0.248,
+        "dominance": -0.014,
+        "sharpness": -0.213
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Lexend",
+      "slug": "lexend",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Lexend[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 64.7,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.525,
+        "width_ratio": 0.549,
+        "curve_ratio": 0.528,
+        "stroke_contrast": 1.05,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.042,
+        "arousal": -0.268,
+        "dominance": 0.004,
+        "sharpness": -0.195
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Epilogue",
+      "slug": "epilogue",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Epilogue[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 61.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.531,
+        "width_ratio": 0.55,
+        "curve_ratio": 0.612,
+        "stroke_contrast": 1.12,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.065,
+        "arousal": -0.24,
+        "dominance": 0.001,
+        "sharpness": -0.202
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Red Hat Display",
+      "slug": "redhatdisplay",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "RedHatDisplay[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 57.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.501,
+        "width_ratio": 0.498,
+        "curve_ratio": 0.537,
+        "stroke_contrast": 1.1,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.054,
+        "arousal": -0.256,
+        "dominance": 0.002,
+        "sharpness": -0.197
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Red Hat Text",
+      "slug": "redhattext",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "RedHatText[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 57.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.488,
+        "width_ratio": 0.498,
+        "curve_ratio": 0.537,
+        "stroke_contrast": 1.11,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.056,
+        "arousal": -0.253,
+        "dominance": 0.001,
+        "sharpness": -0.197
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Syne",
+      "slug": "syne",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "greek",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Syne[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 56.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.503,
+        "curve_ratio": 0.56,
+        "stroke_contrast": 1.07,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.215,
+        "arousal": 0.198,
+        "dominance": 0.184,
+        "sharpness": -0.01
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Unbounded",
+      "slug": "unbounded",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Unbounded[wght].ttf",
+      "weight_min": 200,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 90.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.566,
+        "width_ratio": 0.688,
+        "curve_ratio": 0.486,
+        "stroke_contrast": 1.14,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.037,
+        "arousal": -0.268,
+        "dominance": 0.033,
+        "sharpness": -0.165
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Bricolage Grotesque",
+      "slug": "bricolagegrotesque",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "opsz",
+        "wdth",
+        "wght"
+      ],
+      "font_file": "BricolageGrotesque[opsz,wdth,wght].ttf",
+      "weight_min": 200,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 204.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.528,
+        "width_ratio": 0.515,
+        "curve_ratio": 0.56,
+        "stroke_contrast": 1.26,
+        "default_weight": 800
+      },
+      "pad": {
+        "pleasure": 0.191,
+        "arousal": -0.103,
+        "dominance": 0.209,
+        "sharpness": -0.07
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Chakra Petch",
+      "slug": "chakrapetch",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "thai",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "ChakraPetch-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 20.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.498,
+        "width_ratio": 0.511,
+        "curve_ratio": 0.0,
+        "stroke_contrast": 1.12,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.037,
+        "arousal": -0.366,
+        "dominance": 0.073,
+        "sharpness": -0.101
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Exo 2",
+      "slug": "exo2",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Exo2[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 81.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.487,
+        "width_ratio": 0.519,
+        "curve_ratio": 0.548,
+        "stroke_contrast": 1.16,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.063,
+        "arousal": -0.243,
+        "dominance": 0.006,
+        "sharpness": -0.192
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Raleway",
+      "slug": "raleway",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Raleway[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 87.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.519,
+        "width_ratio": 0.507,
+        "curve_ratio": 0.575,
+        "stroke_contrast": 1.0,
+        "default_weight": 100
+      },
+      "pad": {
+        "pleasure": 0.31,
+        "arousal": -0.236,
+        "dominance": 0.337,
+        "sharpness": -0.605
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Josefin Sans",
+      "slug": "josefinsans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "JosefinSans[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 700,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 50.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.378,
+        "width_ratio": 0.44,
+        "curve_ratio": 0.504,
+        "stroke_contrast": 1.05,
+        "default_weight": 100
+      },
+      "pad": {
+        "pleasure": -0.025,
+        "arousal": -0.27,
+        "dominance": -0.693,
+        "sharpness": -0.098
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "League Spartan",
+      "slug": "leaguespartan",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "LeagueSpartan[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 39.7,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.41,
+        "width_ratio": 0.428,
+        "curve_ratio": 0.523,
+        "stroke_contrast": 1.0,
+        "default_weight": 100
+      },
+      "pad": {
+        "pleasure": -0.041,
+        "arousal": -0.361,
+        "dominance": -0.165,
+        "sharpness": -0.3
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Questrial",
+      "slug": "questrial",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "Questrial-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 40.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.502,
+        "curve_ratio": 0.533,
+        "stroke_contrast": 1.03,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.044,
+        "arousal": -0.267,
+        "dominance": -0.005,
+        "sharpness": -0.203
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Tenor Sans",
+      "slug": "tenorsans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "TenorSans-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 48.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.526,
+        "curve_ratio": 0.552,
+        "stroke_contrast": 2.23,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.13,
+        "arousal": -0.707,
+        "dominance": -0.294,
+        "sharpness": -0.611
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Figtree",
+      "slug": "figtree",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Figtree[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 34.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.499,
+        "curve_ratio": 0.538,
+        "stroke_contrast": 1.1,
+        "default_weight": 300
+      },
+      "pad": {
+        "pleasure": 0.024,
+        "arousal": -0.288,
+        "dominance": -0.046,
+        "sharpness": -0.226
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Nunito",
+      "slug": "nunito",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Nunito[wght].ttf",
+      "weight_min": 200,
+      "weight_max": 1000,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 70.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.484,
+        "width_ratio": 0.491,
+        "curve_ratio": 0.669,
+        "stroke_contrast": 1.1,
+        "default_weight": 200
+      },
+      "pad": {
+        "pleasure": 0.019,
+        "arousal": -0.29,
+        "dominance": -0.113,
+        "sharpness": -0.278
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Nunito Sans",
+      "slug": "nunitosans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "YTLC",
+        "opsz",
+        "wdth",
+        "wght"
+      ],
+      "font_file": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+      "weight_min": 200,
+      "weight_max": 1000,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 149.7,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.484,
+        "width_ratio": 0.491,
+        "curve_ratio": 0.486,
+        "stroke_contrast": 1.1,
+        "default_weight": 200
+      },
+      "pad": {
+        "pleasure": -0.013,
+        "arousal": -0.329,
+        "dominance": -0.09,
+        "sharpness": -0.246
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Quicksand",
+      "slug": "quicksand",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Quicksand[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 700,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 48.8,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.503,
+        "width_ratio": 0.514,
+        "curve_ratio": 0.715,
+        "stroke_contrast": 1.05,
+        "default_weight": 300
+      },
+      "pad": {
+        "pleasure": 0.048,
+        "arousal": -0.258,
+        "dominance": -0.072,
+        "sharpness": -0.26
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Karla",
+      "slug": "karla",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Karla[wght].ttf",
+      "weight_min": 200,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 44.8,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.478,
+        "width_ratio": 0.52,
+        "curve_ratio": 0.547,
+        "stroke_contrast": 1.16,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.063,
+        "arousal": -0.242,
+        "dominance": 0.005,
+        "sharpness": -0.192
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Rubik",
+      "slug": "rubik",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "arabic",
+        "cyrillic",
+        "cyrillic-ext",
+        "hebrew",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Rubik[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 70.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.52,
+        "width_ratio": 0.512,
+        "curve_ratio": 0.677,
+        "stroke_contrast": 1.05,
+        "default_weight": 300
+      },
+      "pad": {
+        "pleasure": 0.04,
+        "arousal": -0.268,
+        "dominance": -0.066,
+        "sharpness": -0.253
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Comfortaa",
+      "slug": "comfortaa",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Comfortaa[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 700,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 56.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.547,
+        "width_ratio": 0.584,
+        "curve_ratio": 0.704,
+        "stroke_contrast": 1.05,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.231,
+        "arousal": 0.221,
+        "dominance": 0.175,
+        "sharpness": -0.028
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Varela Round",
+      "slug": "varelaround",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "hebrew",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "VarelaRound-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 49.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.51,
+        "width_ratio": 0.538,
+        "curve_ratio": 0.741,
+        "stroke_contrast": 1.07,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.083,
+        "arousal": -0.218,
+        "dominance": -0.023,
+        "sharpness": -0.231
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Fredoka",
+      "slug": "fredoka",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "hebrew",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wdth",
+        "wght"
+      ],
+      "font_file": "Fredoka[wdth,wght].ttf",
+      "weight_min": 300,
+      "weight_max": 700,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 110.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.506,
+        "curve_ratio": 0.76,
+        "stroke_contrast": 1.0,
+        "default_weight": 300
+      },
+      "pad": {
+        "pleasure": 0.05,
+        "arousal": -0.256,
+        "dominance": -0.084,
+        "sharpness": -0.274
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Mulish",
+      "slug": "mulish",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Mulish[wght].ttf",
+      "weight_min": 200,
+      "weight_max": 1000,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 53.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.507,
+        "curve_ratio": 0.497,
+        "stroke_contrast": 1.1,
+        "default_weight": 200
+      },
+      "pad": {
+        "pleasure": -0.013,
+        "arousal": -0.328,
+        "dominance": -0.088,
+        "sharpness": -0.246
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Be Vietnam Pro",
+      "slug": "bevietnampro",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "BeVietnamPro-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 48.7,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.53,
+        "width_ratio": 0.558,
+        "curve_ratio": 0.504,
+        "stroke_contrast": 1.1,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.044,
+        "arousal": -0.266,
+        "dominance": 0.014,
+        "sharpness": -0.185
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Assistant",
+      "slug": "assistant",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "hebrew",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Assistant[wght].ttf",
+      "weight_min": 200,
+      "weight_max": 800,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 40.8,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.448,
+        "curve_ratio": 0.558,
+        "stroke_contrast": 1.13,
+        "default_weight": 200
+      },
+      "pad": {
+        "pleasure": 0.004,
+        "arousal": -0.311,
+        "dominance": -0.097,
+        "sharpness": -0.259
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Hind",
+      "slug": "hind",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "devanagari",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Hind-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 35.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.505,
+        "width_ratio": 0.486,
+        "curve_ratio": 0.548,
+        "stroke_contrast": 1.12,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.058,
+        "arousal": -0.251,
+        "dominance": 0.002,
+        "sharpness": -0.198
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Mukta",
+      "slug": "mukta",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "devanagari",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Mukta-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 47.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.468,
+        "width_ratio": 0.471,
+        "curve_ratio": 0.573,
+        "stroke_contrast": 1.35,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.09,
+        "arousal": -0.211,
+        "dominance": 0.014,
+        "sharpness": -0.185
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Noto Sans",
+      "slug": "notosans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "devanagari",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wdth",
+        "wght"
+      ],
+      "font_file": "NotoSans[wdth,wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 85.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.536,
+        "width_ratio": 0.53,
+        "curve_ratio": 0.514,
+        "stroke_contrast": 1.2,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.057,
+        "arousal": -0.25,
+        "dominance": 0.02,
+        "sharpness": -0.18
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Cabin",
+      "slug": "cabin",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wdth",
+        "wght"
+      ],
+      "font_file": "Cabin[wdth,wght].ttf",
+      "weight_min": 400,
+      "weight_max": 700,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 72.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.49,
+        "width_ratio": 0.477,
+        "curve_ratio": 0.603,
+        "stroke_contrast": 1.11,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.356,
+        "arousal": -0.056,
+        "dominance": 0.155,
+        "sharpness": -0.075
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Barlow",
+      "slug": "barlow",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "Barlow-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 41.8,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.506,
+        "width_ratio": 0.487,
+        "curve_ratio": 0.682,
+        "stroke_contrast": 1.15,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.085,
+        "arousal": -0.218,
+        "dominance": -0.012,
+        "sharpness": -0.218
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Commissioner",
+      "slug": "commissioner",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "FLAR",
+        "VOLM",
+        "slnt",
+        "wght"
+      ],
+      "font_file": "Commissioner[FLAR,VOLM,slnt,wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 181.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.494,
+        "width_ratio": 0.507,
+        "curve_ratio": 0.63,
+        "stroke_contrast": 1.0,
+        "default_weight": 100
+      },
+      "pad": {
+        "pleasure": -0.031,
+        "arousal": -0.347,
+        "dominance": -0.164,
+        "sharpness": -0.308
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Readex Pro",
+      "slug": "readexpro",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "arabic",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "HEXP",
+        "wght"
+      ],
+      "font_file": "ReadexPro[HEXP,wght].ttf",
+      "weight_min": 160,
+      "weight_max": 700,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 78.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.525,
+        "width_ratio": 0.545,
+        "curve_ratio": 0.535,
+        "stroke_contrast": 1.05,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.044,
+        "arousal": -0.266,
+        "dominance": 0.003,
+        "sharpness": -0.197
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Atkinson Hyperlegible",
+      "slug": "atkinsonhyperlegible",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "AtkinsonHyperlegible-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 33.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.496,
+        "width_ratio": 0.483,
+        "curve_ratio": 0.542,
+        "stroke_contrast": 1.22,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.069,
+        "arousal": -0.237,
+        "dominance": 0.011,
+        "sharpness": -0.188
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Fira Sans",
+      "slug": "firasans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "FiraSans-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 49.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.527,
+        "width_ratio": 0.508,
+        "curve_ratio": 0.596,
+        "stroke_contrast": 1.29,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.082,
+        "arousal": -0.22,
+        "dominance": 0.015,
+        "sharpness": -0.188
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Source Sans 3",
+      "slug": "sourcesans3",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "SourceSans3[wght].ttf",
+      "weight_min": 200,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 51.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.478,
+        "width_ratio": 0.448,
+        "curve_ratio": 0.555,
+        "stroke_contrast": 1.13,
+        "default_weight": 200
+      },
+      "pad": {
+        "pleasure": 0.005,
+        "arousal": -0.309,
+        "dominance": -0.099,
+        "sharpness": -0.26
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Playfair Display",
+      "slug": "playfairdisplay",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "PlayfairDisplay[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 900,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 71.8,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.514,
+        "width_ratio": 0.509,
+        "curve_ratio": 0.679,
+        "stroke_contrast": 5.56,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.286,
+        "arousal": 0.41,
+        "dominance": 0.36,
+        "sharpness": 0.564
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Bodoni Moda",
+      "slug": "bodonimoda",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "math",
+        "menu",
+        "symbols"
+      ],
+      "axes": [
+        "opsz",
+        "wght"
+      ],
+      "font_file": "BodoniModa[opsz,wght].ttf",
+      "weight_min": 400,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 79.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.46,
+        "width_ratio": 0.533,
+        "curve_ratio": 0.457,
+        "stroke_contrast": 6.36,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.527,
+        "arousal": 0.345,
+        "dominance": 0.464,
+        "sharpness": 0.532
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Cormorant Garamond",
+      "slug": "cormorantgaramond",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "CormorantGaramond[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 84.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.386,
+        "width_ratio": 0.44,
+        "curve_ratio": 0.802,
+        "stroke_contrast": 3.2,
+        "default_weight": 300
+      },
+      "pad": {
+        "pleasure": 0.477,
+        "arousal": 0.283,
+        "dominance": 0.284,
+        "sharpness": 0.359
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Cormorant",
+      "slug": "cormorant",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Cormorant[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 66.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.386,
+        "width_ratio": 0.439,
+        "curve_ratio": 0.802,
+        "stroke_contrast": 3.2,
+        "default_weight": 300
+      },
+      "pad": {
+        "pleasure": 0.477,
+        "arousal": 0.283,
+        "dominance": 0.284,
+        "sharpness": 0.359
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Cinzel",
+      "slug": "cinzel",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Cinzel[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 900,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 51.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.639,
+        "curve_ratio": 0.389,
+        "stroke_contrast": 2.57,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.391,
+        "arousal": 0.18,
+        "dominance": 0.388,
+        "sharpness": 0.458
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Prata",
+      "slug": "prata",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "Prata-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 39.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.518,
+        "width_ratio": 0.547,
+        "curve_ratio": 0.479,
+        "stroke_contrast": 5.39,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.504,
+        "arousal": 0.317,
+        "dominance": 0.451,
+        "sharpness": 0.514
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "DM Serif Display",
+      "slug": "dmserifdisplay",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "DMSerifDisplay-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 50.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.481,
+        "width_ratio": 0.515,
+        "curve_ratio": 0.487,
+        "stroke_contrast": 8.0,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.561,
+        "arousal": 0.386,
+        "dominance": 0.486,
+        "sharpness": 0.551
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "DM Serif Text",
+      "slug": "dmseriftext",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "DMSerifText-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 52.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.48,
+        "width_ratio": 0.51,
+        "curve_ratio": 0.5,
+        "stroke_contrast": 5.13,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.506,
+        "arousal": 0.317,
+        "dominance": 0.436,
+        "sharpness": 0.5
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Fraunces",
+      "slug": "fraunces",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "SOFT",
+        "WONK",
+        "opsz",
+        "wght"
+      ],
+      "font_file": "Fraunces[SOFT,WONK,opsz,wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 179.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.482,
+        "width_ratio": 0.598,
+        "curve_ratio": 0.705,
+        "stroke_contrast": 2.7,
+        "default_weight": 900
+      },
+      "pad": {
+        "pleasure": 0.603,
+        "arousal": 0.418,
+        "dominance": 0.587,
+        "sharpness": 0.546
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Instrument Serif",
+      "slug": "instrumentserif",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "InstrumentSerif-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 43.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.51,
+        "width_ratio": 0.392,
+        "curve_ratio": 0.741,
+        "stroke_contrast": 2.93,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.478,
+        "arousal": 0.275,
+        "dominance": 0.34,
+        "sharpness": 0.389
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Newsreader",
+      "slug": "newsreader",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "opsz",
+        "wght"
+      ],
+      "font_file": "Newsreader[opsz,wght].ttf",
+      "weight_min": 200,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 201.8,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.426,
+        "width_ratio": 0.463,
+        "curve_ratio": 0.437,
+        "stroke_contrast": 1.89,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.372,
+        "arousal": 0.149,
+        "dominance": 0.328,
+        "sharpness": 0.398
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Libre Baskerville",
+      "slug": "librebaskerville",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "LibreBaskerville[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 700,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 62.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.53,
+        "width_ratio": 0.587,
+        "curve_ratio": 0.562,
+        "stroke_contrast": 2.36,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.41,
+        "arousal": 0.2,
+        "dominance": 0.356,
+        "sharpness": 0.415
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Lora",
+      "slug": "lora",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "math",
+        "menu",
+        "symbols",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Lora[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 63.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.524,
+        "curve_ratio": 0.662,
+        "stroke_contrast": 2.39,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.785,
+        "arousal": 0.683,
+        "dominance": 0.511,
+        "sharpness": 0.313
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Merriweather",
+      "slug": "merriweather",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "opsz",
+        "wdth",
+        "wght"
+      ],
+      "font_file": "Merriweather[opsz,wdth,wght].ttf",
+      "weight_min": 300,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 543.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.555,
+        "width_ratio": 0.549,
+        "curve_ratio": 0.44,
+        "stroke_contrast": 1.98,
+        "default_weight": 300
+      },
+      "pad": {
+        "pleasure": 0.304,
+        "arousal": -0.152,
+        "dominance": 0.394,
+        "sharpness": 0.178
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "EB Garamond",
+      "slug": "ebgaramond",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "EBGaramond[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 81.8,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.4,
+        "width_ratio": 0.437,
+        "curve_ratio": 0.901,
+        "stroke_contrast": 2.4,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.486,
+        "arousal": 0.288,
+        "dominance": 0.29,
+        "sharpness": 0.34
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Crimson Pro",
+      "slug": "crimsonpro",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "CrimsonPro[wght].ttf",
+      "weight_min": 200,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 95.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.42,
+        "width_ratio": 0.46,
+        "curve_ratio": 0.466,
+        "stroke_contrast": 1.94,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.381,
+        "arousal": 0.16,
+        "dominance": 0.326,
+        "sharpness": 0.395
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Spectral",
+      "slug": "spectral",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "Spectral-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 48.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.45,
+        "width_ratio": 0.502,
+        "curve_ratio": 0.404,
+        "stroke_contrast": 1.94,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.366,
+        "arousal": 0.143,
+        "dominance": 0.34,
+        "sharpness": 0.411
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Vollkorn",
+      "slug": "vollkorn",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Vollkorn[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 75.8,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.458,
+        "width_ratio": 0.506,
+        "curve_ratio": 0.827,
+        "stroke_contrast": 2.15,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.452,
+        "arousal": 0.249,
+        "dominance": 0.298,
+        "sharpness": 0.349
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Bitter",
+      "slug": "bitter",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Bitter[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 64.7,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.522,
+        "width_ratio": 0.517,
+        "curve_ratio": 0.308,
+        "stroke_contrast": 1.1,
+        "default_weight": 100
+      },
+      "pad": {
+        "pleasure": 0.181,
+        "arousal": -0.073,
+        "dominance": 0.157,
+        "sharpness": 0.286
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Alegreya",
+      "slug": "alegreya",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Alegreya[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 64.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.452,
+        "width_ratio": 0.467,
+        "curve_ratio": 0.668,
+        "stroke_contrast": 1.69,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.778,
+        "arousal": 0.634,
+        "dominance": 0.367,
+        "sharpness": 0.603
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Castoro",
+      "slug": "castoro",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Castoro[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 700,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 54.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.475,
+        "width_ratio": 0.512,
+        "curve_ratio": 0.803,
+        "stroke_contrast": 3.02,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.49,
+        "arousal": 0.296,
+        "dominance": 0.34,
+        "sharpness": 0.391
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Marcellus",
+      "slug": "marcellus",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Marcellus-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 28.7,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.502,
+        "curve_ratio": 0.59,
+        "stroke_contrast": 2.37,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.421,
+        "arousal": 0.21,
+        "dominance": 0.343,
+        "sharpness": 0.402
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Gilda Display",
+      "slug": "gildadisplay",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "GildaDisplay-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 38.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.473,
+        "width_ratio": 0.507,
+        "curve_ratio": 0.622,
+        "stroke_contrast": 3.78,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.488,
+        "arousal": 0.294,
+        "dominance": 0.387,
+        "sharpness": 0.446
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Yeseva One",
+      "slug": "yesevaone",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "YesevaOne-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 37.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.573,
+        "curve_ratio": 0.544,
+        "stroke_contrast": 8.0,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.47,
+        "arousal": 0.519,
+        "dominance": 0.408,
+        "sharpness": 0.215
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Abril Fatface",
+      "slug": "abrilfatface",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "AbrilFatface-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 30.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.476,
+        "width_ratio": 0.537,
+        "curve_ratio": 0.426,
+        "stroke_contrast": 7.5,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.444,
+        "arousal": 0.486,
+        "dominance": 0.411,
+        "sharpness": 0.224
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Gloock",
+      "slug": "gloock",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Gloock-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 53.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.508,
+        "width_ratio": 0.526,
+        "curve_ratio": 0.538,
+        "stroke_contrast": 8.0,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.47,
+        "arousal": 0.517,
+        "dominance": 0.406,
+        "sharpness": 0.212
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Young Serif",
+      "slug": "youngserif",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "YoungSerif-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 56.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.579,
+        "curve_ratio": 0.703,
+        "stroke_contrast": 1.82,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.403,
+        "arousal": 0.191,
+        "dominance": 0.306,
+        "sharpness": 0.361
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Brygada 1918",
+      "slug": "brygada1918",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Brygada1918[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 42.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.46,
+        "width_ratio": 0.533,
+        "curve_ratio": 0.397,
+        "stroke_contrast": 2.38,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.389,
+        "arousal": 0.174,
+        "dominance": 0.367,
+        "sharpness": 0.437
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Piazzolla",
+      "slug": "piazzolla",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "opsz",
+        "wght"
+      ],
+      "font_file": "Piazzolla[opsz,wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 80.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.478,
+        "width_ratio": 0.468,
+        "curve_ratio": 0.457,
+        "stroke_contrast": 1.21,
+        "default_weight": 100
+      },
+      "pad": {
+        "pleasure": 0.224,
+        "arousal": -0.021,
+        "dominance": 0.14,
+        "sharpness": 0.264
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Zilla Slab",
+      "slug": "zillaslab",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "ZillaSlab-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 60.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.445,
+        "width_ratio": 0.493,
+        "curve_ratio": 0.393,
+        "stroke_contrast": 1.2,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.303,
+        "arousal": 0.064,
+        "dominance": 0.289,
+        "sharpness": 0.36
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Arvo",
+      "slug": "arvo",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Arvo-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 35.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.506,
+        "width_ratio": 0.555,
+        "curve_ratio": 0.391,
+        "stroke_contrast": 1.1,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.049,
+        "arousal": 0.173,
+        "dominance": 0.564,
+        "sharpness": 0.722
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Roboto Slab",
+      "slug": "robotoslab",
+      "license_dir": "apache",
+      "license": "APACHE2",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "RobotoSlab[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 48.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.528,
+        "width_ratio": 0.545,
+        "curve_ratio": 0.343,
+        "stroke_contrast": 1.21,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.287,
+        "arousal": 0.046,
+        "dominance": 0.309,
+        "sharpness": 0.378
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "IBM Plex Serif",
+      "slug": "ibmplexserif",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "IBMPlexSerif-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 50.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.516,
+        "width_ratio": 0.538,
+        "curve_ratio": 0.382,
+        "stroke_contrast": 1.81,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.347,
+        "arousal": 0.121,
+        "dominance": 0.345,
+        "sharpness": 0.413
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Noto Serif",
+      "slug": "notoserif",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "math",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wdth",
+        "wght"
+      ],
+      "font_file": "NotoSerif[wdth,wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 104.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.536,
+        "width_ratio": 0.549,
+        "curve_ratio": 0.54,
+        "stroke_contrast": 2.06,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.389,
+        "arousal": 0.173,
+        "dominance": 0.342,
+        "sharpness": 0.401
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Gelasio",
+      "slug": "gelasio",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Gelasio[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 48.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.481,
+        "width_ratio": 0.499,
+        "curve_ratio": 0.81,
+        "stroke_contrast": 2.64,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.474,
+        "arousal": 0.276,
+        "dominance": 0.325,
+        "sharpness": 0.374
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Literata",
+      "slug": "literata",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "opsz",
+        "wght"
+      ],
+      "font_file": "Literata[opsz,wght].ttf",
+      "weight_min": 200,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 184.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.507,
+        "width_ratio": 0.556,
+        "curve_ratio": 0.517,
+        "stroke_contrast": 1.66,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.359,
+        "arousal": 0.136,
+        "dominance": 0.319,
+        "sharpness": 0.382
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Petrona",
+      "slug": "petrona",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Petrona[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 78.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.443,
+        "width_ratio": 0.493,
+        "curve_ratio": 0.527,
+        "stroke_contrast": 1.76,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.376,
+        "arousal": 0.155,
+        "dominance": 0.313,
+        "sharpness": 0.378
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "STIX Two Text",
+      "slug": "stixtwotext",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "STIXTwoText[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 45.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.473,
+        "width_ratio": 0.481,
+        "curve_ratio": 0.534,
+        "stroke_contrast": 2.5,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.42,
+        "arousal": 0.209,
+        "dominance": 0.352,
+        "sharpness": 0.414
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Bebas Neue",
+      "slug": "bebasneue",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "BebasNeue-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 30.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.7,
+        "width_ratio": 0.389,
+        "curve_ratio": 0.312,
+        "stroke_contrast": 1.1,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.166,
+        "arousal": 0.129,
+        "dominance": 0.232,
+        "sharpness": 0.033
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Oswald",
+      "slug": "oswald",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Oswald[wght].ttf",
+      "weight_min": 200,
+      "weight_max": 700,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 48.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.578,
+        "width_ratio": 0.4,
+        "curve_ratio": 0.532,
+        "stroke_contrast": 1.3,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.292,
+        "arousal": -0.199,
+        "dominance": 0.44,
+        "sharpness": 0.223
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Anton",
+      "slug": "anton",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "Anton-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 35.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.732,
+        "width_ratio": 0.455,
+        "curve_ratio": 0.471,
+        "stroke_contrast": 1.08,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.186,
+        "arousal": 0.156,
+        "dominance": 0.218,
+        "sharpness": 0.01
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Barlow Condensed",
+      "slug": "barlowcondensed",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "BarlowCondensed-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 40.7,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.506,
+        "width_ratio": 0.381,
+        "curve_ratio": 0.62,
+        "stroke_contrast": 1.15,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.078,
+        "arousal": -0.231,
+        "dominance": -0.012,
+        "sharpness": -0.217
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Archivo Black",
+      "slug": "archivoblack",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "ArchivoBlack-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 43.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.528,
+        "width_ratio": 0.613,
+        "curve_ratio": 0.553,
+        "stroke_contrast": 1.37,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.078,
+        "arousal": -0.22,
+        "dominance": 0.035,
+        "sharpness": -0.165
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Righteous",
+      "slug": "righteous",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Righteous-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 27.7,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.526,
+        "width_ratio": 0.523,
+        "curve_ratio": 0.523,
+        "stroke_contrast": 1.0,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.197,
+        "arousal": 0.177,
+        "dominance": 0.186,
+        "sharpness": -0.008
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Pacifico",
+      "slug": "pacifico",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "HANDWRITING",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "Pacifico-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 68.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.46,
+        "width_ratio": 0.459,
+        "curve_ratio": 0.943,
+        "stroke_contrast": 1.19,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.133,
+        "arousal": 0.237,
+        "dominance": -0.213,
+        "sharpness": -0.17
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Lobster",
+      "slug": "lobster",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "Lobster-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 94.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.443,
+        "curve_ratio": 0.707,
+        "stroke_contrast": 1.79,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.551,
+        "arousal": 0.992,
+        "dominance": 0.499,
+        "sharpness": 0.304
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Caveat",
+      "slug": "caveat",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "HANDWRITING",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Caveat[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 154.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.4,
+        "width_ratio": 0.359,
+        "curve_ratio": 0.936,
+        "stroke_contrast": 1.0,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.117,
+        "arousal": 0.214,
+        "dominance": -0.245,
+        "sharpness": -0.199
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Kalam",
+      "slug": "kalam",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "HANDWRITING",
+      "subsets": [
+        "devanagari",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Kalam-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 44.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.526,
+        "width_ratio": 0.453,
+        "curve_ratio": 1.0,
+        "stroke_contrast": 1.0,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.116,
+        "arousal": 0.214,
+        "dominance": -0.233,
+        "sharpness": -0.196
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Indie Flower",
+      "slug": "indieflower",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "HANDWRITING",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "IndieFlower-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 46.7,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.454,
+        "width_ratio": 0.455,
+        "curve_ratio": 0.924,
+        "stroke_contrast": 1.06,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.115,
+        "arousal": 0.215,
+        "dominance": -0.224,
+        "sharpness": -0.179
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Permanent Marker",
+      "slug": "permanentmarker",
+      "license_dir": "apache",
+      "license": "APACHE2",
+      "category": "HANDWRITING",
+      "subsets": [
+        "latin",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "PermanentMarker-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 64.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.61,
+        "width_ratio": 0.554,
+        "curve_ratio": 0.897,
+        "stroke_contrast": 1.18,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.109,
+        "arousal": 0.21,
+        "dominance": -0.186,
+        "sharpness": -0.148
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Bungee",
+      "slug": "bungee",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "Bungee-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 33.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.712,
+        "curve_ratio": 0.473,
+        "stroke_contrast": 1.16,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.202,
+        "arousal": 0.193,
+        "dominance": 0.22,
+        "sharpness": 0.033
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Bagel Fat One",
+      "slug": "bagelfatone",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "korean",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "BagelFatOne-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 46.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.523,
+        "width_ratio": 0.529,
+        "curve_ratio": 0.728,
+        "stroke_contrast": 1.0,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.233,
+        "arousal": 0.22,
+        "dominance": 0.16,
+        "sharpness": -0.043
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Dela Gothic One",
+      "slug": "delagothicone",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "cyrillic",
+        "greek",
+        "japanese",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "DelaGothicOne-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 24.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.54,
+        "width_ratio": 0.67,
+        "curve_ratio": 0.705,
+        "stroke_contrast": 1.16,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.241,
+        "arousal": 0.237,
+        "dominance": 0.191,
+        "sharpness": -0.01
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Chivo",
+      "slug": "chivo",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Chivo[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 58.7,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.511,
+        "width_ratio": 0.541,
+        "curve_ratio": 0.554,
+        "stroke_contrast": 1.35,
+        "default_weight": 500
+      },
+      "pad": {
+        "pleasure": 0.306,
+        "arousal": -0.192,
+        "dominance": -0.017,
+        "sharpness": -0.195
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Big Shoulders Display",
+      "slug": "bigshouldersdisplay",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "DISPLAY",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "BigShouldersDisplay[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 68.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.6,
+        "width_ratio": 0.255,
+        "curve_ratio": 0.626,
+        "stroke_contrast": 1.0,
+        "default_weight": 100
+      },
+      "pad": {
+        "pleasure": 0.131,
+        "arousal": 0.094,
+        "dominance": 0.017,
+        "sharpness": -0.133
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Six Caps",
+      "slug": "sixcaps",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "SixCaps.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 28.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.75,
+        "width_ratio": 0.224,
+        "curve_ratio": 0.341,
+        "stroke_contrast": 1.33,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.037,
+        "arousal": -0.293,
+        "dominance": 0.053,
+        "sharpness": -0.159
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Archivo Narrow",
+      "slug": "archivonarrow",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "ArchivoNarrow[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 34.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.526,
+        "width_ratio": 0.403,
+        "curve_ratio": 0.565,
+        "stroke_contrast": 1.14,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.023,
+        "arousal": -0.673,
+        "dominance": -0.216,
+        "sharpness": -0.646
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Fjalla One",
+      "slug": "fjallaone",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "FjallaOne-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 91.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.672,
+        "width_ratio": 0.434,
+        "curve_ratio": 0.512,
+        "stroke_contrast": 1.33,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.064,
+        "arousal": -0.249,
+        "dominance": 0.039,
+        "sharpness": -0.172
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "JetBrains Mono",
+      "slug": "jetbrainsmono",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "JetBrainsMono[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 85.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.55,
+        "width_ratio": 0.6,
+        "curve_ratio": 0.45,
+        "stroke_contrast": 1.11,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.318,
+        "arousal": -0.518,
+        "dominance": -0.239,
+        "sharpness": -0.171
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "IBM Plex Mono",
+      "slug": "ibmplexmono",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "symbols2",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "IBMPlexMono-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 34.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.516,
+        "width_ratio": 0.6,
+        "curve_ratio": 0.494,
+        "stroke_contrast": 1.22,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.296,
+        "arousal": -0.49,
+        "dominance": -0.238,
+        "sharpness": -0.17
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Space Mono",
+      "slug": "spacemono",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "SpaceMono-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 35.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.496,
+        "width_ratio": 0.612,
+        "curve_ratio": 0.435,
+        "stroke_contrast": 1.08,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.321,
+        "arousal": -0.52,
+        "dominance": -0.245,
+        "sharpness": -0.173
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Fira Code",
+      "slug": "firacode",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "symbols2"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "FiraCode[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 68.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.525,
+        "width_ratio": 0.6,
+        "curve_ratio": 0.596,
+        "stroke_contrast": 1.15,
+        "default_weight": 300
+      },
+      "pad": {
+        "pleasure": -0.316,
+        "arousal": -0.511,
+        "dominance": -0.304,
+        "sharpness": -0.222
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Roboto Mono",
+      "slug": "robotomono",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "RobotoMono[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 45.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.528,
+        "width_ratio": 0.6,
+        "curve_ratio": 0.657,
+        "stroke_contrast": 1.12,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.28,
+        "arousal": -0.47,
+        "dominance": -0.267,
+        "sharpness": -0.207
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "DM Mono",
+      "slug": "dmmono",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "DMMono-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 29.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.496,
+        "width_ratio": 0.6,
+        "curve_ratio": 0.552,
+        "stroke_contrast": 1.09,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.299,
+        "arousal": -0.494,
+        "dominance": -0.26,
+        "sharpness": -0.193
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Inconsolata",
+      "slug": "inconsolata",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wdth",
+        "wght"
+      ],
+      "font_file": "Inconsolata[wdth,wght].ttf",
+      "weight_min": 200,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 129.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.457,
+        "width_ratio": 0.5,
+        "curve_ratio": 0.571,
+        "stroke_contrast": 1.2,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.454,
+        "arousal": -0.675,
+        "dominance": -0.563,
+        "sharpness": -0.122
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Source Code Pro",
+      "slug": "sourcecodepro",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "SourceCodePro[wght].ttf",
+      "weight_min": 200,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 33.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.478,
+        "width_ratio": 0.6,
+        "curve_ratio": 0.542,
+        "stroke_contrast": 1.13,
+        "default_weight": 200
+      },
+      "pad": {
+        "pleasure": -0.755,
+        "arousal": -0.526,
+        "dominance": -0.297,
+        "sharpness": -0.112
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Overpass Mono",
+      "slug": "overpassmono",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "OverpassMono[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 35.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.511,
+        "width_ratio": 0.616,
+        "curve_ratio": 0.562,
+        "stroke_contrast": 1.16,
+        "default_weight": 300
+      },
+      "pad": {
+        "pleasure": -0.321,
+        "arousal": -0.515,
+        "dominance": -0.299,
+        "sharpness": -0.214
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Azeret Mono",
+      "slug": "azeretmono",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "AzeretMono[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 41.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.544,
+        "width_ratio": 0.65,
+        "curve_ratio": 0.511,
+        "stroke_contrast": 1.13,
+        "default_weight": 100
+      },
+      "pad": {
+        "pleasure": -0.396,
+        "arousal": -0.598,
+        "dominance": -0.385,
+        "sharpness": -0.261
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Geist Mono",
+      "slug": "geistmono",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "symbols2",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "GeistMono[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 36.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.53,
+        "width_ratio": 0.6,
+        "curve_ratio": 0.521,
+        "stroke_contrast": 1.07,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.309,
+        "arousal": -0.507,
+        "dominance": -0.254,
+        "sharpness": -0.188
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Red Hat Mono",
+      "slug": "redhatmono",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "RedHatMono[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 37.7,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.488,
+        "width_ratio": 0.6,
+        "curve_ratio": 0.54,
+        "stroke_contrast": 1.11,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.298,
+        "arousal": -0.492,
+        "dominance": -0.257,
+        "sharpness": -0.189
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Fragment Mono",
+      "slug": "fragmentmono",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "FragmentMono-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 61.5,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.524,
+        "width_ratio": 0.618,
+        "curve_ratio": 0.573,
+        "stroke_contrast": 1.18,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.288,
+        "arousal": -0.479,
+        "dominance": -0.25,
+        "sharpness": -0.186
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Martian Mono",
+      "slug": "martianmono",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wdth",
+        "wght"
+      ],
+      "font_file": "MartianMono[wdth,wght].ttf",
+      "weight_min": 100,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 69.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.6,
+        "width_ratio": 0.75,
+        "curve_ratio": 0.507,
+        "stroke_contrast": 1.06,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.324,
+        "arousal": -0.519,
+        "dominance": -0.235,
+        "sharpness": -0.171
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Roboto",
+      "slug": "roboto",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "math",
+        "menu",
+        "symbols",
+        "vietnamese"
+      ],
+      "axes": [
+        "wdth",
+        "wght"
+      ],
+      "font_file": "Roboto[wdth,wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 99.4,
+      "is_generic_default": true,
+      "geometry": {
+        "x_height_ratio": 0.528,
+        "width_ratio": 0.499,
+        "curve_ratio": 0.49,
+        "stroke_contrast": 1.18,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.134,
+        "arousal": -0.498,
+        "dominance": 0.047,
+        "sharpness": -0.509
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Open Sans",
+      "slug": "opensans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "hebrew",
+        "latin",
+        "latin-ext",
+        "math",
+        "menu",
+        "symbols",
+        "vietnamese"
+      ],
+      "axes": [
+        "wdth",
+        "wght"
+      ],
+      "font_file": "OpenSans[wdth,wght].ttf",
+      "weight_min": 300,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 116.0,
+      "is_generic_default": true,
+      "geometry": {
+        "x_height_ratio": 0.535,
+        "width_ratio": 0.522,
+        "curve_ratio": 0.554,
+        "stroke_contrast": 1.19,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.429,
+        "arousal": -0.95,
+        "dominance": -0.731,
+        "sharpness": -0.458
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Lato",
+      "slug": "lato",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "Lato-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 68.9,
+      "is_generic_default": true,
+      "geometry": {
+        "x_height_ratio": 0.506,
+        "width_ratio": 0.493,
+        "curve_ratio": 0.667,
+        "stroke_contrast": 1.18,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.341,
+        "arousal": -0.021,
+        "dominance": 0.185,
+        "sharpness": -0.181
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Poppins",
+      "slug": "poppins",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "devanagari",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Poppins-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 15.1,
+      "is_generic_default": true,
+      "geometry": {
+        "x_height_ratio": 0.548,
+        "width_ratio": 0.561,
+        "curve_ratio": 0.548,
+        "stroke_contrast": 1.18,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.059,
+        "arousal": -0.247,
+        "dominance": 0.018,
+        "sharpness": -0.184
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Montserrat",
+      "slug": "montserrat",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Montserrat[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 80.8,
+      "is_generic_default": true,
+      "geometry": {
+        "x_height_ratio": 0.517,
+        "width_ratio": 0.556,
+        "curve_ratio": 0.489,
+        "stroke_contrast": 1.05,
+        "default_weight": 100
+      },
+      "pad": {
+        "pleasure": -0.053,
+        "arousal": -0.372,
+        "dominance": -0.134,
+        "sharpness": -0.273
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Acme",
+      "slug": "acme",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Acme-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 18.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.25,
+        "width_ratio": 0.455,
+        "curve_ratio": 0.479,
+        "stroke_contrast": 1.28,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.322,
+        "arousal": -0.111,
+        "dominance": 0.233,
+        "sharpness": -0.457
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Advent Pro",
+      "slug": "adventpro",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [
+        "wdth",
+        "wght"
+      ],
+      "font_file": "AdventPro[wdth,wght].ttf",
+      "weight_min": 100,
+      "weight_max": 900,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 95.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.501,
+        "width_ratio": 0.407,
+        "curve_ratio": 0.478,
+        "stroke_contrast": 1.08,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.102,
+        "arousal": -0.304,
+        "dominance": -0.073,
+        "sharpness": -0.24
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Aldrich",
+      "slug": "aldrich",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Aldrich-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 42.3,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.52,
+        "width_ratio": 0.566,
+        "curve_ratio": 0.221,
+        "stroke_contrast": 1.0,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.351,
+        "arousal": 0.071,
+        "dominance": 0.24,
+        "sharpness": 0.776
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Allerta Stencil",
+      "slug": "allertastencil",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "AllertaStencil-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 15.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.551,
+        "width_ratio": 0.584,
+        "curve_ratio": 0.5,
+        "stroke_contrast": 1.49,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.229,
+        "arousal": 0.199,
+        "dominance": 0.402,
+        "sharpness": 0.554
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Amethysta",
+      "slug": "amethysta",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Amethysta-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 57.4,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.534,
+        "curve_ratio": 0.43,
+        "stroke_contrast": 1.97,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.348,
+        "arousal": -0.483,
+        "dominance": 0.034,
+        "sharpness": 0.314
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Anonymous Pro",
+      "slug": "anonymouspro",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "MONOSPACE",
+      "subsets": [
+        "cyrillic",
+        "greek",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "AnonymousPro-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 50.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.455,
+        "width_ratio": 0.546,
+        "curve_ratio": 0.541,
+        "stroke_contrast": 1.18,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": -0.233,
+        "arousal": -0.66,
+        "dominance": -0.413,
+        "sharpness": -0.399
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Arimo",
+      "slug": "arimo",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "greek",
+        "greek-ext",
+        "hebrew",
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Arimo[wght].ttf",
+      "weight_min": 400,
+      "weight_max": 700,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 28.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.528,
+        "width_ratio": 0.49,
+        "curve_ratio": 0.597,
+        "stroke_contrast": 1.24,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.264,
+        "arousal": -0.095,
+        "dominance": 0.468,
+        "sharpness": -0.21
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Arizonia",
+      "slug": "arizonia",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "HANDWRITING",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "Arizonia-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 64.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.28,
+        "width_ratio": 0.369,
+        "curve_ratio": 0.986,
+        "stroke_contrast": 1.0,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.125,
+        "arousal": 0.823,
+        "dominance": -0.51,
+        "sharpness": -0.069
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Cabin Condensed",
+      "slug": "cabincondensed",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [],
+      "font_file": "CabinCondensed-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": true,
+      "woff2_latin_kb": 40.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.49,
+        "width_ratio": 0.418,
+        "curve_ratio": 0.62,
+        "stroke_contrast": 1.07,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.239,
+        "arousal": -0.612,
+        "dominance": -0.1,
+        "sharpness": -0.691
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Copse",
+      "slug": "copse",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Copse-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": false,
+      "woff2_latin_kb": 58.7,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.489,
+        "width_ratio": 0.524,
+        "curve_ratio": 0.766,
+        "stroke_contrast": 1.39,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.382,
+        "arousal": 0.162,
+        "dominance": 0.264,
+        "sharpness": 0.316
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Dosis",
+      "slug": "dosis",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "Dosis[wght].ttf",
+      "weight_min": 200,
+      "weight_max": 800,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 57.1,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.472,
+        "width_ratio": 0.411,
+        "curve_ratio": 0.717,
+        "stroke_contrast": 1.0,
+        "default_weight": 200
+      },
+      "pad": {
+        "pleasure": -0.368,
+        "arousal": -0.892,
+        "dominance": -0.791,
+        "sharpness": -0.527
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Josefin Slab",
+      "slug": "josefinslab",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "menu"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "JosefinSlab[wght].ttf",
+      "weight_min": 100,
+      "weight_max": 700,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 44.9,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.375,
+        "width_ratio": 0.468,
+        "curve_ratio": 0.553,
+        "stroke_contrast": 1.0,
+        "default_weight": 100
+      },
+      "pad": {
+        "pleasure": 0.224,
+        "arousal": -0.02,
+        "dominance": 0.096,
+        "sharpness": 0.223
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Merriweather Sans",
+      "slug": "merriweathersans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu",
+        "vietnamese"
+      ],
+      "axes": [
+        "wght"
+      ],
+      "font_file": "MerriweatherSans[wght].ttf",
+      "weight_min": 300,
+      "weight_max": 800,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 77.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.557,
+        "width_ratio": 0.547,
+        "curve_ratio": 0.592,
+        "stroke_contrast": 1.32,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.081,
+        "arousal": -0.221,
+        "dominance": 0.024,
+        "sharpness": -0.181
+      },
+      "pad_source": "ridge_calibrated"
+    },
+    {
+      "family": "Nobile",
+      "slug": "nobile",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Nobile-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 39.6,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.571,
+        "width_ratio": 0.545,
+        "curve_ratio": 0.595,
+        "stroke_contrast": 1.35,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.21,
+        "arousal": -0.111,
+        "dominance": 0.219,
+        "sharpness": -0.19
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "PT Sans",
+      "slug": "ptsans",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SANS_SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "PT_Sans-Web-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 101.8,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.481,
+        "curve_ratio": 0.54,
+        "stroke_contrast": 1.19,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.202,
+        "arousal": -0.495,
+        "dominance": 0.001,
+        "sharpness": -0.88
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "PT Serif",
+      "slug": "ptserif",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "cyrillic",
+        "cyrillic-ext",
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "PT_Serif-Web-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": true,
+      "has_inr": true,
+      "woff2_latin_kb": 75.2,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.5,
+        "width_ratio": 0.503,
+        "curve_ratio": 0.556,
+        "stroke_contrast": 2.06,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.595,
+        "arousal": 0.478,
+        "dominance": 0.495,
+        "sharpness": 0.864
+      },
+      "pad_source": "odonovan_2014"
+    },
+    {
+      "family": "Quattrocento",
+      "slug": "quattrocento",
+      "license_dir": "ofl",
+      "license": "OFL",
+      "category": "SERIF",
+      "subsets": [
+        "latin",
+        "latin-ext",
+        "menu"
+      ],
+      "axes": [],
+      "font_file": "Quattrocento-Regular.ttf",
+      "weight_min": 400,
+      "weight_max": 400,
+      "has_tnum": false,
+      "has_inr": false,
+      "woff2_latin_kb": 122.0,
+      "is_generic_default": false,
+      "geometry": {
+        "x_height_ratio": 0.459,
+        "width_ratio": 0.517,
+        "curve_ratio": 0.589,
+        "stroke_contrast": 1.45,
+        "default_weight": 400
+      },
+      "pad": {
+        "pleasure": 0.359,
+        "arousal": 0.135,
+        "dominance": 0.288,
+        "sharpness": 0.349
+      },
+      "pad_source": "ridge_calibrated"
+    }
+  ]
+}

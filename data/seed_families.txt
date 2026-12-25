@@ -1,0 +1,174 @@
+# Curated Google Fonts seed pool (OFL / Apache 2.0)
+# Format: slug | family_name (slug matches google/fonts/ofl/<slug> or apache/<slug>)
+# Includes 5 generic defaults (Roboto, Open Sans, Lato, Poppins, Montserrat) for calibration anchors.
+
+# Neo-Grotesk & Clinical Sans
+inter|Inter
+dmsans|DM Sans
+plusjakartasans|Plus Jakarta Sans
+manrope|Manrope
+worksans|Work Sans
+ibmplexsans|IBM Plex Sans
+instrument_sans|Instrument Sans
+albert_sans|Albert Sans
+publicsans|Public Sans
+archivo|Archivo
+hanken_grotesk|Hanken Grotesk
+schibsted_grotesk|Schibsted Grotesk
+onest|Onest
+wixmadefortext|Wix Madefor Text
+golostext|Golos Text
+rethink_sans|Rethink Sans
+geist|Geist
+intertight|Inter Tight
+
+# Geometric & Tech Sans
+spacegrotesk|Space Grotesk
+outfit|Outfit
+sora|Sora
+urbanist|Urbanist
+jost|Jost
+lexend|Lexend
+epilogue|Epilogue
+red_hat_display|Red Hat Display
+red_hat_text|Red Hat Text
+syne|Syne
+unbounded|Unbounded
+bricolagegrotesque|Bricolage Grotesque
+chakra_petch|Chakra Petch
+exo2|Exo 2
+raleway|Raleway
+josefinsans|Josefin Sans
+leaguespartan|League Spartan
+questrial|Questrial
+tenor_sans|Tenor Sans
+
+# Humanist & Warm Sans
+figtree|Figtree
+nunito|Nunito
+nunitosans|Nunito Sans
+quicksand|Quicksand
+karla|Karla
+rubik|Rubik
+comfortaa|Comfortaa
+varelaround|Varela Round
+fredoka|Fredoka
+mulish|Mulish
+bevietnampro|Be Vietnam Pro
+assistant|Assistant
+hind|Hind
+mukta|Mukta
+notosans|Noto Sans
+cabin|Cabin
+barlow|Barlow
+commissioner|Commissioner
+readexpro|Readex Pro
+atkinsonhyperlegible|Atkinson Hyperlegible
+firasans|Fira Sans
+source_sans_3|Source Sans 3
+
+# High-Contrast & Editorial Serif
+playfairdisplay|Playfair Display
+bodonimoda|Bodoni Moda
+cormorantgaramond|Cormorant Garamond
+cormorant|Cormorant
+cinzel|Cinzel
+prata|Prata
+dmserifdisplay|DM Serif Display
+dmseriftext|DM Serif Text
+fraunces|Fraunces
+instrument_serif|Instrument Serif
+newsreader|Newsreader
+libre_baskerville|Libre Baskerville
+lora|Lora
+merriweather|Merriweather
+ebgaramond|EB Garamond
+crimsonpro|Crimson Pro
+spectral|Spectral
+vollkorn|Vollkorn
+bitter|Bitter
+alegreya|Alegreya
+castoro|Castoro
+marcellus|Marcellus
+gilda_display|Gilda Display
+yesevaone|Yeseva One
+abrilfatface|Abril Fatface
+gloock|Gloock
+youngserif|Young Serif
+brygada1918|Brygada 1918
+piazzolla|Piazzolla
+zilla_slab|Zilla Slab
+arvo|Arvo
+robotoslab|Roboto Slab
+ibmplexserif|IBM Plex Serif
+notoserif|Noto Serif
+gelasio|Gelasio
+literata|Literata
+petrona|Petrona
+stixtwotext|STIX Two Text
+
+# Display / Expressive / Cultural
+bebasneue|Bebas Neue
+oswald|Oswald
+anton|Anton
+barlowcondensed|Barlow Condensed
+archivoblack|Archivo Black
+right_eous|Righteous
+pacifico|Pacifico
+lobster|Lobster
+caveat|Caveat
+kalam|Kalam
+indieflower|Indie Flower
+permanentmarker|Permanent Marker
+bungee|Bungee
+bagelfatone|Bagel Fat One
+delagothicone|Dela Gothic One
+chivo|Chivo
+bigshouldersdisplay|Big Shoulders Display
+sixcaps|Six Caps
+archivo_narrow|Archivo Narrow
+fjallaone|Fjalla One
+
+# Monospace / Data / Specs
+jetbrainsmono|JetBrains Mono
+ibmplexmono|IBM Plex Mono
+spacemono|Space Mono
+firacode|Fira Code
+robotomono|Roboto Mono
+dmmono|DM Mono
+inconsolata|Inconsolata
+sourcecodepro|Source Code Pro
+overpassmono|Overpass Mono
+azeretmono|Azeret Mono
+geistmono|Geist Mono
+red_hat_mono|Red Hat Mono
+fragmentmono|Fragment Mono
+martianmono|Martian Mono
+
+# Calibration anchors (hidden by default via is_generic_default=true)
+roboto|Roboto
+opensans|Open Sans
+lato|Lato
+poppins|Poppins
+montserrat|Montserrat
+
+# Additional O'Donovan (2014) Google Web Fonts overlaps (improves CV calibration n)
+acme|Acme
+adventpro|Advent Pro
+aldrich|Aldrich
+allertastencil|Allerta Stencil
+amethysta|Amethysta
+anonymouspro|Anonymous Pro
+arimo|Arimo
+arizonia|Arizonia
+cabincondensed|Cabin Condensed
+copse|Copse
+dosis|Dosis
+josefinslab|Josefin Slab
+merriweathersans|Merriweather Sans
+nobile|Nobile
+ptsans|PT Sans
+ptserif|PT Serif
+quattrocento|Quattrocento
+ubuntu|Ubuntu
+ubuntumono|Ubuntu Mono
