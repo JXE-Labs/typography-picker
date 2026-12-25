@@ -189,7 +189,18 @@ def _run(argv: list[str] | None = None) -> int:
 
     data_path = os.path.join(ROOT_DIR, "fonts.json")
     with open(data_path, encoding="utf-8") as f:
-        fonts = json.load(f)["fonts"]
+        payload = json.load(f)
+    fonts = payload["fonts"]
+    cv_report = payload.get("meta", {}).get("cv_report", {})
+    mae_note = ""
+    if cv_report:
+        mae_note = (
+            f"Note: ridge_calibrated 5-fold MAE ±"
+            f"P={cv_report['pleasure']['mae_cv']:.2f},"
+            f"A={cv_report['arousal']['mae_cv']:.2f},"
+            f"D={cv_report['dominance']['mae_cv']:.2f},"
+            f"S={cv_report['sharpness']['mae_cv']:.2f}"
+        )
     model = TypeEmotionModel(fonts, vocab)
     excl_cats = _split_csv(args.exclude_category)
     excl_fams = _split_csv(args.exclude_family)
@@ -285,6 +296,8 @@ def _run(argv: list[str] | None = None) -> int:
                     print("  B: " + _fmt_font(p["body"]) + f"  Δxh={p['body_xh_gap']:.3f}")
                 if p["mono"]:
                     print("  M: " + _fmt_font(p["mono"]) + f"  wts={_fmt_weights(p['mono'])}")
+            if mae_note and any(p["heading"]["pad_source"] == "ridge_calibrated" for p in res):
+                print(f"\n{mae_note}")
         return 0
 
     res = model.rank(
@@ -307,6 +320,8 @@ def _run(argv: list[str] | None = None) -> int:
         print(f"Mood: {'+'.join(tokens)}  PAD({target.pleasure:+.2f},{target.arousal:+.2f},{target.dominance:+.2f}|s={target.sharpness:+.2f})")
         for r in res:
             print("  " + _fmt_font(r["font"], r["score"], r["delta"]))
+        if mae_note and any(r["font"]["pad_source"] == "ridge_calibrated" for r in res):
+            print(f"\n{mae_note}")
     return 0
 
 

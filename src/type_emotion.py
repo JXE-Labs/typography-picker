@@ -210,10 +210,10 @@ def predict_linear(weights: list[float], x: list[float]) -> float:
     return sum(w * v for w, v in zip(weights, x))
 
 
-def feature_vector(geom: dict[str, Any], category: str) -> list[float]:
+def feature_vector(geom: dict[str, Any], category: str, mode: str = "base") -> list[float]:
     """Standard numerical features for ridge calibration (last term = intercept)."""
     cat = (category or "SANS_SERIF").upper()
-    return [
+    base = [
         geom.get("x_height_ratio", 0.50),
         geom.get("width_ratio", 0.52),
         geom.get("curve_ratio", 0.50),
@@ -223,8 +223,17 @@ def feature_vector(geom: dict[str, Any], category: str) -> list[float]:
         1.0 if cat == "DISPLAY" else 0.0,
         1.0 if cat == "MONOSPACE" else 0.0,
         1.0 if cat == "HANDWRITING" else 0.0,
-        1.0,
     ]
+    if mode == "expanded":
+        base.extend([
+            geom.get("stem_weight_ratio", 0.09),
+            geom.get("cap_to_x_ratio", 1.40),
+            geom.get("ascender_descender_ratio", 1.15),
+            geom.get("serif_flare", 1.0),
+            geom.get("aperture_ratio", 0.45),
+        ])
+    base.append(1.0)
+    return base
 
 
 class TypeEmotionModel:

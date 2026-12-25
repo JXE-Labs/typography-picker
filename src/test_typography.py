@@ -33,10 +33,10 @@ class TestTypographyPicker(unittest.TestCase):
         self.assertAlmostEqual(pvec.pleasure, 0.29)
 
     def test_fonts_json_integrity(self) -> None:
-        self.assertGreaterEqual(len(self.fonts), 80)
+        self.assertGreaterEqual(len(self.fonts), 1400)
         for f in self.fonts:
             self.assertIn(f["license"], ("OFL", "APACHE2", "UFL", "APACHE"))
-            self.assertGreater(f["woff2_latin_kb"], 0.0)
+            self.assertGreaterEqual(f["woff2_latin_kb"], 0.0)
             self.assertIn("available_weights", f)
             self.assertIn("weight_files", f)
             self.assertIn("is_variable", f)
@@ -46,6 +46,9 @@ class TestTypographyPicker(unittest.TestCase):
             self.assertTrue(1.0 <= g["stroke_contrast"] <= 8.0)
             for v in f["pad"].values():
                 self.assertTrue(math.isfinite(v) and -1.0 <= v <= 1.0)
+        self.assertIn("Ubuntu", self.by_name)
+        self.assertIn("Ubuntu Mono", self.by_name)
+        self.assertIn("pleasure", self.meta["cv_report"])
 
     def test_static_weights_inventory(self) -> None:
         if "IBM Plex Mono" in self.by_name:

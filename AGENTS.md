@@ -4,7 +4,7 @@ Concise operating guide for humans and coding agents using or modifying `JXE-Lab
 
 ## 1. Purpose & Architecture
 
-Empirical Google Fonts selector and pairing engine mapping the **same `27` canonical `PAD + SHARP` coordinates** used by `sanzo-wada-colors` and `brandname-generator` onto **`153` free OFL / Apache Google Fonts**.
+Empirical Google Fonts selector and pairing engine mapping the **same `27` canonical `PAD + SHARP` coordinates** used by `sanzo-wada-colors` and `brandname-generator` onto **`2,048` free OFL / Apache / UFL Google Fonts** (sparse-cloned across `ofl/`, `apache/`, `ufl/`).
 
 - **Zero runtime deps:** `src/pick_font.py` and `src/type_emotion.py` use Python stdlib only and read static `fonts.json` (no network calls).
 - **One-time build deps (`--extra build`):** `fonttools` + `brotli` inside `src/build_fonts.py` (cached downloads live in gitignored `.cache/`).
@@ -12,10 +12,10 @@ Empirical Google Fonts selector and pairing engine mapping the **same `27` canon
 
 ### Files
 - `data/mood_vocab.json` — canonical 27-term `PAD + SHARP` vocabulary (Plutchik 1980 + Ou et al. 2004 / Sanzo Wada). Do **not** add invented aliases (`clinical`, `editorial`, `bold`).
-- `data/seed_families.txt` — curated Google Fonts pool (`slug | Name`), including 5 generic defaults (`Roboto`, `Open Sans`, `Lato`, `Poppins`, `Montserrat`) kept as calibration anchors.
-- `fonts.json` — static generated catalog (`meta` + `fonts[]`: measured geometry, `has_tnum`, `has_inr`, `woff2_latin_kb`, `subsets`, `axes`, `pad`, `pad_source`).
-- `src/type_emotion.py` — pure library: `MoodVector`, `load_mood_vocab`, `resolve_mood`, `fit_ridge`, `TypeEmotionModel` (`rank`, `pair_body`, `pick_pairs`).
-- `src/build_fonts.py` — fetches `google/fonts` `METADATA.pb` + `.ttf` and **O'Donovan et al. (2014)** `attribute.zip` (`~donovan/font/attribute.zip`), measures outlines, computes real `latin + ₹` `.woff2` KB, runs 5-fold CV ridge regression, writes `fonts.json`.
+- `data/seed_families.txt` — optional 155-family smoke subset (`--seed-only`).
+- `fonts.json` — minified static catalog (`1.55 MB`, `meta` + `2,048` `fonts[]`: measured geometry including `stem_weight_ratio`, `cap_to_x_ratio`, `ascender_descender_ratio`, `serif_flare`, `aperture_ratio`, `is_variable`, `available_weights`, `weight_files`, `has_tnum`, `has_inr`, `woff2_latin_kb`, `subsets`, `axes`, `pad`, `pad_source`).
+- `src/type_emotion.py` — pure library: `MoodVector`, `load_mood_vocab`, `resolve_mood`, `pad_delta`, `supports_weight`, `contrast_basis`, `fit_ridge`, `TypeEmotionModel` (`rank`, `pair_body`, `pick_single_family`, `pick_pairs`).
+- `src/build_fonts.py` — scans `.cache/gf-meta/{ofl,apache,ufl}/*/METADATA.pb`, fetches 1 regular TTF/family in parallel (`--workers 12`), measures outlines + real `latin + ₹` `.woff2` KB, matches **O'Donovan et al. (2014)** (`n=142/166`), runs 5-fold CV gate (base 9 vs expanded 14 features per axis), writes minified `fonts.json`.
 - `src/pick_font.py` — thin CLI over `TypeEmotionModel` and `fonts.json`.
 - `src/test_typography.py` — `unittest` suite.
 
@@ -77,7 +77,13 @@ pairs = model.pick_pairs(target, require_inr=True, limit=3)
 
 ## 5. Empirical Limits & Rules for Agents
 
-- **Calibration honesty (`n = 31` O'Donovan 2014 overlaps, 5-fold CV):** `sharpness` (`R²=+0.330`) and `pleasure` (`R²=+0.318`) are solid; `dominance` (`+0.140`) is modest; `arousal` (`+0.079`) is weak from static outlines alone. Treat CLI output as a ranked shortlist — inspect visually before locking.
+- **Calibration honesty (`n = 142/166` O'Donovan 2014 overlaps, 5-fold CV across `2,048` families):**
+  - `arousal`: `R²=+0.499`, `MAE=0.282` (`base`)
+  - `dominance`: `R²=+0.370`, `MAE=0.330` (`expanded`)
+  - `pleasure`: `R²=+0.287`, `MAE=0.318` (`expanded`)
+  - `sharpness`: `R²=+0.223`, `MAE=0.354` (`expanded`)
+  - Always treat CLI output as a ranked shortlist — render visually (e.g. specimen PNG) before locking.
+- **Script-first font tip:** across the full 2,048-font catalog, regional script fonts (`Arya`, `Dhurjati`, `NATS`, `Alyamama`) include tiny Latin glyphs. Pass `--subset latin` (and optionally `--require-tnum`) for clean Latin-first D2C pairings.
 - **Currency trap:** several popular fonts (`Instrument Sans`, `Hanken Grotesk`, `Outfit`, `Sora`, `Urbanist`, `Jost`, `Syne`, `Karla`, `JetBrains Mono`, `DM Mono`, `Open Sans`) lack `₹` (`U+20B9`) in the measured master file. Always pass `--require-inr` for INR pricing.
 - **Do not trust `METADATA.pb` blindly for `MONOSPACE`:** `build_fonts.py` overrides category using actual uniform `hmtx` advance widths (`Inconsolata`, `Red Hat Mono`, `Fragment Mono`, `Martian Mono`).
 - **Keep runtime pure:** never import `fontTools`, `argparse`, or network modules inside `src/type_emotion.py`.
