@@ -133,6 +133,21 @@ def _pick_regular_font(font_entries: list[dict[str, Any]]) -> dict[str, Any] | N
     return exact[0] if exact else sorted(pool, key=lambda f: abs(f["weight"] - 400))[0]
 
 
+def _extract_weight_inventory(font_entries: list[dict[str, Any]]) -> tuple[dict[str, str], list[int], bool]:
+    """Return (weight_files map for normal style, sorted static weights, has_italic)."""
+    weight_files: dict[str, str] = {}
+    has_italic = False
+    for f in font_entries:
+        if f["style"] == "italic":
+            has_italic = True
+            continue
+        if f["style"] == "normal":
+            key = str(f["weight"])
+            weight_files.setdefault(key, f["filename"])
+    weights = sorted(int(k) for k in weight_files)
+    return weight_files, weights, has_italic
+
+
 def _scan_run_lengths(xs: list[float], tol: float) -> list[float]:
     """Estimate painted stroke widths from sorted x/y contour intersections."""
     if len(xs) < 2:
@@ -157,7 +172,6 @@ def _glyph_stem_contrast(tt: TTFont, cmap: dict[int, str], upm: float, x_height:
             return []
         pen = RecordingPen()
         glyf_set[glyph_name].draw(pen)
-        pts: list[tuple[float, float]] = []
         cur: tuple[float, float] = (0.0, 0.0)
         start: tuple[float, float] = (0.0, 0.0)
         edges: list[tuple[tuple[float, float], tuple[float, float]]] = []
@@ -168,7 +182,6 @@ def _glyph_stem_contrast(tt: TTFont, cmap: dict[int, str], upm: float, x_height:
                 edges.append((cur, args[0]))
                 cur = args[0]
             elif op in ("qCurveTo", "curveTo"):
-                # Approximate curves with chords across control points.
                 for p in args:
                     edges.append((cur, p))
                     cur = p
@@ -199,8 +212,8 @@ def _glyph_stem_contrast(tt: TTFont, cmap: dict[int, str], upm: float, x_height:
             xs = [p[0] for _, args in pen_h.value for p in args if isinstance(p, tuple)]
             ys = [p[1] for _, args in pen_h.value for p in args if isinstance(p, tuple)]
             if xs and ys:
-                mid_y = (min(ys) + max(ys)) * 0.25  # lower vertical stem band
-                mid_x = (min(xs) + max(xs)) * 0.50  # crossbar center
+                mid_y = (min(ys) + max(ys)) * 0.25
+                mid_x = (min(xs) + max(xs)) * 0.50
                 v_widths.extend(_scan_run_lengths(collect_crossings(g_h, "y", mid_y), tol))
                 h_widths.extend(_scan_run_lengths(collect_crossings(g_h, "x", mid_x), tol))
         except Exception:
@@ -247,7 +260,6 @@ def measure_ttf(ttf_path: str) -> dict[str, Any]:
     widths = [hmtx[cmap[ord(ch)]][0] / upm for ch in "abcdefghijklmnopqrstuvwxyz" if ord(ch) in cmap]
     width_ratio = round(sum(widths) / len(widths), 3) if widths else 0.52
 
-    # Curve vs straight-line segment ratio across representative letters.
     glyf_set = tt.getGlyphSet()
     curves = lines = 0
     for ch in "aegnosHRMS":
@@ -269,22 +281,20 @@ def measure_ttf(ttf_path: str) -> dict[str, Any]:
         feats = tt["GSUB"].table.FeatureList
         if feats:
             has_tnum = any(fr.FeatureTag == "tnum" for fr in feats.FeatureRecord)
-    # Tabular numerals by default when digits 0-9 share identical advance width.
     digit_widths = {hmtx[cmap[ord(d)]][0] for d in "0123456789" if ord(d) in cmap}
     if len(digit_widths) == 1:
         has_tnum = True
-    # Detect actual monospace even when Google Fonts METADATA.pb mislabels category.
     sample_mono = {hmtx[cmap[ord(c)]][0] for c in "ilmwMW01" if ord(c) in cmap}
     is_monospace = len(sample_mono) == 1 and bool(sample_mono)
     has_inr = 0x20B9 in cmap
 
+    is_variable = "fvar" in tt
     w_min = w_max = default_w = int(getattr(os2, "usWeightClass", 400) or 400)
-    if "fvar" in tt:
+    if is_variable:
         for ax in tt["fvar"].axes:
             if ax.axisTag == "wght":
                 w_min, w_max, default_w = int(ax.minValue), int(ax.maxValue), int(ax.defaultValue)
 
-    # Real latin + INR subsetted woff2 KB (no guessing!).
     woff2_kb = 0.0
     try:
         sub_tt = TTFont(ttf_path)
@@ -306,6 +316,7 @@ def measure_ttf(ttf_path: str) -> dict[str, Any]:
         "width_ratio": width_ratio,
         "curve_ratio": curve_ratio,
         "stroke_contrast": stroke_contrast,
+        "is_variable": is_variable,
         "weight_min": w_min,
         "weight_max": w_max,
         "default_weight": default_w,
@@ -323,7 +334,6 @@ def load_odonovan_targets() -> dict[str, dict[str, float]]:
     if not blob:
         print("WARN: Could not download O'Donovan attribute.zip; using heuristic priors only.")
         return {}
-    targets: dict[str, dict[str, float]] = {}
     with zipfile.ZipFile(io.BytesIO(blob)) as zf:
         raw_text = zf.read("attributeData/estimatedAttributes.csv").decode("utf-8", errors="replace")
         raw_text = raw_text.replace("\r\n", "\n").replace("\r", "\n")
@@ -331,7 +341,6 @@ def load_odonovan_targets() -> dict[str, dict[str, float]]:
     if len(rows) < 2:
         return {}
     header = [h.strip().lower() for h in rows[0]]
-    # Aggregate across weight/style variants (e.g. Arvo-Bold, Arvo-BoldItalic -> arvo).
     agg: dict[str, dict[str, list[float]]] = {}
     for row in rows[1:]:
         if len(row) < 5:
@@ -343,13 +352,12 @@ def load_odonovan_targets() -> dict[str, dict[str, float]]:
             if col_name not in ODONOVAN_MAP:
                 continue
             try:
-                val = (float(raw_v) - 50.0) / 50.0  # 0..100 -> -1..+1
+                val = (float(raw_v) - 50.0) / 50.0
             except ValueError:
                 continue
             for axis, sign in ODONOVAN_MAP[col_name]:
                 bucket[axis].append(sign * val)
     targets: dict[str, dict[str, float]] = {}
-    # Z-score each axis across the 200-font corpus so outputs span full [-1, +1].
     raw_means = {
         nm: {ax: sum(vals) / len(vals) for ax, vals in b.items()}
         for nm, b in agg.items()
@@ -360,7 +368,6 @@ def load_odonovan_targets() -> dict[str, dict[str, float]]:
         mu = sum(vs) / len(vs)
         sd = math.sqrt(sum((v - mu) ** 2 for v in vs) / len(vs)) or 1.0
         for nm, m in raw_means.items():
-            # Scale z-score softly into [-1, +1] (2 sigma -> ±1.0).
             targets.setdefault(nm, {})[ax] = round(max(-1.0, min(1.0, (m[ax] - mu) / (2.0 * sd))), 3)
     return targets
 
@@ -407,6 +414,14 @@ def _fetch_family(slug: str, expected_name: str) -> dict[str, Any] | None:
             geom = measure_ttf(ttf_dest)
             name = meta["name"] or expected_name
             is_mono = geom.pop("is_monospace")
+            is_var = geom.pop("is_variable")
+            w_min = geom.pop("weight_min")
+            w_max = geom.pop("weight_max")
+            weight_files, static_weights, has_italic = _extract_weight_inventory(meta["fonts"])
+            # For static multi-file families, expose full span from METADATA.pb.
+            if not is_var and static_weights:
+                w_min = min(w_min, static_weights[0])
+                w_max = max(w_max, static_weights[-1])
             cat = "MONOSPACE" if is_mono else meta["category"]
             return {
                 "family": name,
@@ -417,8 +432,12 @@ def _fetch_family(slug: str, expected_name: str) -> dict[str, Any] | None:
                 "subsets": meta["subsets"],
                 "axes": meta["axes"],
                 "font_file": reg["filename"],
-                "weight_min": geom.pop("weight_min"),
-                "weight_max": geom.pop("weight_max"),
+                "is_variable": is_var,
+                "has_italic": has_italic,
+                "weight_min": w_min,
+                "weight_max": w_max,
+                "available_weights": static_weights,
+                "weight_files": weight_files,
                 "has_tnum": geom.pop("has_tnum"),
                 "has_inr": geom.pop("has_inr"),
                 "woff2_latin_kb": geom.pop("woff2_latin_kb"),
@@ -444,7 +463,8 @@ def main() -> int:
         rec = _fetch_family(slug, name)
         if rec:
             entries.append(rec)
-            print(f"  OK  {rec['family']:24s} {rec['category']:12s} xh={rec['geometry']['x_height_ratio']:.2f} cr={rec['geometry']['curve_ratio']:.2f} sc={rec['geometry']['stroke_contrast']:.2f} tnum={rec['has_tnum']} inr={rec['has_inr']} {rec['woff2_latin_kb']}KB")
+            wts = f"{rec['weight_min']}..{rec['weight_max']}"
+            print(f"  OK  {rec['family']:24s} {rec['category']:12s} wts={wts:8s} xh={rec['geometry']['x_height_ratio']:.2f} cr={rec['geometry']['curve_ratio']:.2f} sc={rec['geometry']['stroke_contrast']:.2f} tnum={rec['has_tnum']} inr={rec['has_inr']} {rec['woff2_latin_kb']}KB")
         else:
             missed.append(name)
             print(f"  MISS {name}")

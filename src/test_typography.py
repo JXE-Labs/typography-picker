@@ -11,7 +11,7 @@ ROOT_DIR = os.path.dirname(SRC_DIR)
 if SRC_DIR not in sys.path:
     sys.path.insert(0, SRC_DIR)
 
-from type_emotion import TypeEmotionModel, load_mood_vocab, resolve_mood  # noqa: E402
+from type_emotion import TypeEmotionModel, load_mood_vocab, resolve_mood, supports_weight  # noqa: E402
 
 
 class TestTypographyPicker(unittest.TestCase):
@@ -37,6 +37,9 @@ class TestTypographyPicker(unittest.TestCase):
         for f in self.fonts:
             self.assertIn(f["license"], ("OFL", "APACHE2", "UFL", "APACHE"))
             self.assertGreater(f["woff2_latin_kb"], 0.0)
+            self.assertIn("available_weights", f)
+            self.assertIn("weight_files", f)
+            self.assertIn("is_variable", f)
             g = f["geometry"]
             self.assertTrue(0.25 <= g["x_height_ratio"] <= 0.85)
             self.assertTrue(0.0 <= g["curve_ratio"] <= 1.0)
@@ -44,8 +47,14 @@ class TestTypographyPicker(unittest.TestCase):
             for v in f["pad"].values():
                 self.assertTrue(math.isfinite(v) and -1.0 <= v <= 1.0)
 
+    def test_static_weights_inventory(self) -> None:
+        if "IBM Plex Mono" in self.by_name:
+            ibm = self.by_name["IBM Plex Mono"]
+            self.assertTrue(supports_weight(ibm, 500))
+            self.assertIn("500", ibm["weight_files"])
+            self.assertFalse(supports_weight(ibm, 900))
+
     def test_geometry_ground_truth(self) -> None:
-        # High-contrast serif must exceed geometric sans in stroke_contrast.
         if "Playfair Display" in self.by_name and "Inter" in self.by_name:
             self.assertGreater(
                 self.by_name["Playfair Display"]["geometry"]["stroke_contrast"],
@@ -55,14 +64,13 @@ class TestTypographyPicker(unittest.TestCase):
                 self.by_name["Inter"]["geometry"]["x_height_ratio"],
                 self.by_name["Playfair Display"]["geometry"]["x_height_ratio"],
             )
-        # Rounded sans should have higher curve_ratio than angular display/grotesk.
         if "Nunito" in self.by_name and "Space Grotesk" in self.by_name:
             self.assertGreater(
                 self.by_name["Nunito"]["geometry"]["curve_ratio"],
                 self.by_name["Space Grotesk"]["geometry"]["curve_ratio"],
             )
 
-    def test_pairing_and_filters(self) -> None:
+    def test_pairing_delta_contrast_and_single_family(self) -> None:
         target, _ = resolve_mood("cool,restrained,grounded,trust", self.vocab)
         pairs = self.model.pick_pairs(target, max_kb=100.0, require_inr=True, limit=3)
         self.assertGreaterEqual(len(pairs), 1)
@@ -70,12 +78,37 @@ class TestTypographyPicker(unittest.TestCase):
             self.assertTrue(p["heading"]["has_inr"])
             self.assertLessEqual(p["heading"]["woff2_latin_kb"], 100.0)
             self.assertFalse(p["heading"]["is_generic_default"])
+            self.assertIn("worst_axis", p["heading_delta"])
             if p["body"]:
                 self.assertNotEqual(p["body"]["family"], p["heading"]["family"])
                 self.assertTrue(p["body"]["has_inr"])
                 self.assertLessEqual(p["body"]["woff2_latin_kb"], 100.0)
+                self.assertIn(p["contrast_basis"], ("category", "variable_width", "stroke_contrast", "weight_range", "low_contrast"))
             if p["mono"]:
                 self.assertTrue(p["mono"]["has_tnum"])
+
+        singles = self.model.pick_single_family(target, require_inr=True, limit=3)
+        self.assertGreaterEqual(len(singles), 1)
+        for s in singles:
+            self.assertTrue(supports_weight(s["font"], 400))
+            self.assertTrue(supports_weight(s["font"], 700))
+
+    def test_exclude_and_weight_filters(self) -> None:
+        target, _ = resolve_mood("cool,restrained,grounded,trust", self.vocab)
+        res = self.model.rank(
+            target,
+            role="heading",
+            exclude_categories=["SANS_SERIF", "DISPLAY"],
+            exclude_families=["Merriweather"],
+            require_weights=[400, 700],
+            limit=5,
+        )
+        self.assertGreater(len(res), 0)
+        for r in res:
+            self.assertNotIn(r["font"]["category"], ("SANS_SERIF", "DISPLAY"))
+            self.assertNotEqual(r["font"]["family"], "Merriweather")
+            self.assertTrue(supports_weight(r["font"], 400))
+            self.assertTrue(supports_weight(r["font"], 700))
 
     def test_category_subset_and_lookup(self) -> None:
         target, _ = resolve_mood("neutral", self.vocab)

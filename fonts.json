@@ -47,8 +47,16 @@
         "wght"
       ],
       "font_file": "Inter[opsz,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Inter[opsz,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 123.1,
@@ -84,8 +92,16 @@
         "wght"
       ],
       "font_file": "DMSans[opsz,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 1000,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "DMSans[opsz,wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 136.4,
@@ -122,8 +138,16 @@
         "wght"
       ],
       "font_file": "PlusJakartaSans[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 200,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "PlusJakartaSans[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 49.5,
@@ -162,8 +186,16 @@
         "wght"
       ],
       "font_file": "Manrope[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 200,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Manrope[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 56.3,
@@ -199,8 +231,16 @@
         "wght"
       ],
       "font_file": "WorkSans[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "WorkSans[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 87.3,
@@ -240,8 +280,16 @@
         "wght"
       ],
       "font_file": "IBMPlexSans[wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "IBMPlexSans[wdth,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 122.5,
@@ -277,8 +325,16 @@
         "wght"
       ],
       "font_file": "InstrumentSans[wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "InstrumentSans[wdth,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 104.5,
@@ -313,8 +369,16 @@
         "wght"
       ],
       "font_file": "AlbertSans[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "AlbertSans[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 63.5,
@@ -350,8 +414,16 @@
         "wght"
       ],
       "font_file": "PublicSans[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "PublicSans[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 48.5,
@@ -388,8 +460,16 @@
         "wght"
       ],
       "font_file": "Archivo[wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Archivo[wdth,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 179.1,
@@ -426,8 +506,16 @@
         "wght"
       ],
       "font_file": "HankenGrotesk[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "HankenGrotesk[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 62.3,
@@ -462,8 +550,16 @@
         "wght"
       ],
       "font_file": "SchibstedGrotesk[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "SchibstedGrotesk[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 88.9,
@@ -503,8 +599,16 @@
         "wght"
       ],
       "font_file": "Onest[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Onest[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 48.9,
@@ -542,8 +646,24 @@
         "wght"
       ],
       "font_file": "WixMadeforText[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 800,
+      "available_weights": [
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "weight_files": {
+        "400": "WixMadeforText[wght].ttf",
+        "500": "WixMadeforText-Medium.ttf",
+        "600": "WixMadeforText-SemiBold.ttf",
+        "700": "WixMadeforText-Bold.ttf",
+        "800": "WixMadeforText-ExtraBold.ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 52.1,
@@ -580,8 +700,16 @@
         "wght"
       ],
       "font_file": "GolosText[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "GolosText[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 70.2,
@@ -616,8 +744,16 @@
         "wght"
       ],
       "font_file": "RethinkSans[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "RethinkSans[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 68.9,
@@ -655,8 +791,16 @@
         "wght"
       ],
       "font_file": "Geist[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Geist[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 57.0,
@@ -696,8 +840,16 @@
         "wght"
       ],
       "font_file": "InterTight[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "InterTight[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 79.8,
@@ -733,8 +885,16 @@
         "wght"
       ],
       "font_file": "SpaceGrotesk[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 300,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "SpaceGrotesk[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 45.2,
@@ -769,8 +929,16 @@
         "wght"
       ],
       "font_file": "Outfit[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Outfit[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 59.8,
@@ -805,8 +973,16 @@
         "wght"
       ],
       "font_file": "Sora[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 100,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Sora[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 53.3,
@@ -841,8 +1017,16 @@
         "wght"
       ],
       "font_file": "Urbanist[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Urbanist[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 47.1,
@@ -878,8 +1062,16 @@
         "wght"
       ],
       "font_file": "Jost[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Jost[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 49.2,
@@ -915,8 +1107,16 @@
         "wght"
       ],
       "font_file": "Lexend[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Lexend[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 64.7,
@@ -952,8 +1152,16 @@
         "wght"
       ],
       "font_file": "Epilogue[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Epilogue[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 61.6,
@@ -988,8 +1196,16 @@
         "wght"
       ],
       "font_file": "RedHatDisplay[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 300,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "RedHatDisplay[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 57.9,
@@ -1024,8 +1240,16 @@
         "wght"
       ],
       "font_file": "RedHatText[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 300,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "RedHatText[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 57.5,
@@ -1061,8 +1285,16 @@
         "wght"
       ],
       "font_file": "Syne[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Syne[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 56.2,
@@ -1100,8 +1332,16 @@
         "wght"
       ],
       "font_file": "Unbounded[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 200,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Unbounded[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 90.0,
@@ -1139,8 +1379,16 @@
         "wght"
       ],
       "font_file": "BricolageGrotesque[opsz,wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 200,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "BricolageGrotesque[opsz,wdth,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 204.5,
@@ -1175,8 +1423,24 @@
       ],
       "axes": [],
       "font_file": "ChakraPetch-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": true,
+      "weight_min": 300,
+      "weight_max": 700,
+      "available_weights": [
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "weight_files": {
+        "300": "ChakraPetch-Light.ttf",
+        "400": "ChakraPetch-Regular.ttf",
+        "500": "ChakraPetch-Medium.ttf",
+        "600": "ChakraPetch-SemiBold.ttf",
+        "700": "ChakraPetch-Bold.ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 20.1,
@@ -1214,8 +1478,16 @@
         "wght"
       ],
       "font_file": "Exo2[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Exo2[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 81.4,
@@ -1253,8 +1525,16 @@
         "wght"
       ],
       "font_file": "Raleway[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Raleway[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 87.2,
@@ -1290,8 +1570,16 @@
         "wght"
       ],
       "font_file": "JosefinSans[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "JosefinSans[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 50.9,
@@ -1327,8 +1615,16 @@
         "wght"
       ],
       "font_file": "LeagueSpartan[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "LeagueSpartan[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 39.7,
@@ -1362,8 +1658,16 @@
       ],
       "axes": [],
       "font_file": "Questrial-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Questrial-Regular.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 40.4,
@@ -1397,8 +1701,16 @@
       ],
       "axes": [],
       "font_file": "TenorSans-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "TenorSans-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 48.2,
@@ -1433,8 +1745,16 @@
         "wght"
       ],
       "font_file": "Figtree[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 300,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Figtree[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 34.4,
@@ -1472,8 +1792,16 @@
         "wght"
       ],
       "font_file": "Nunito[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 200,
       "weight_max": 1000,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Nunito[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 70.1,
@@ -1514,8 +1842,16 @@
         "wght"
       ],
       "font_file": "NunitoSans[YTLC,opsz,wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 200,
       "weight_max": 1000,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "NunitoSans[YTLC,opsz,wdth,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 149.7,
@@ -1551,8 +1887,16 @@
         "wght"
       ],
       "font_file": "Quicksand[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 300,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Quicksand[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 48.8,
@@ -1587,8 +1931,16 @@
         "wght"
       ],
       "font_file": "Karla[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 200,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Karla[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 44.8,
@@ -1627,8 +1979,16 @@
         "wght"
       ],
       "font_file": "Rubik[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 300,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Rubik[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 70.3,
@@ -1667,8 +2027,16 @@
         "wght"
       ],
       "font_file": "Comfortaa[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 300,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Comfortaa[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 56.6,
@@ -1703,8 +2071,16 @@
       ],
       "axes": [],
       "font_file": "VarelaRound-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "VarelaRound-Regular.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 49.3,
@@ -1741,8 +2117,16 @@
         "wght"
       ],
       "font_file": "Fredoka[wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 300,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Fredoka[wdth,wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 110.9,
@@ -1780,8 +2164,16 @@
         "wght"
       ],
       "font_file": "Mulish[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 200,
       "weight_max": 1000,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Mulish[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 53.5,
@@ -1815,8 +2207,32 @@
       ],
       "axes": [],
       "font_file": "BeVietnamPro-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": true,
+      "weight_min": 100,
+      "weight_max": 900,
+      "available_weights": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "weight_files": {
+        "100": "BeVietnamPro-Thin.ttf",
+        "200": "BeVietnamPro-ExtraLight.ttf",
+        "300": "BeVietnamPro-Light.ttf",
+        "400": "BeVietnamPro-Regular.ttf",
+        "500": "BeVietnamPro-Medium.ttf",
+        "600": "BeVietnamPro-SemiBold.ttf",
+        "700": "BeVietnamPro-Bold.ttf",
+        "800": "BeVietnamPro-ExtraBold.ttf",
+        "900": "BeVietnamPro-Black.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 48.7,
@@ -1852,8 +2268,16 @@
         "wght"
       ],
       "font_file": "Assistant[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 200,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Assistant[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 40.8,
@@ -1887,8 +2311,24 @@
       ],
       "axes": [],
       "font_file": "Hind-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": false,
+      "weight_min": 300,
+      "weight_max": 700,
+      "available_weights": [
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "weight_files": {
+        "300": "Hind-Light.ttf",
+        "400": "Hind-Regular.ttf",
+        "500": "Hind-Medium.ttf",
+        "600": "Hind-SemiBold.ttf",
+        "700": "Hind-Bold.ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 35.0,
@@ -1922,8 +2362,28 @@
       ],
       "axes": [],
       "font_file": "Mukta-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": false,
+      "weight_min": 200,
+      "weight_max": 800,
+      "available_weights": [
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "weight_files": {
+        "200": "Mukta-ExtraLight.ttf",
+        "300": "Mukta-Light.ttf",
+        "400": "Mukta-Regular.ttf",
+        "500": "Mukta-Medium.ttf",
+        "600": "Mukta-SemiBold.ttf",
+        "700": "Mukta-Bold.ttf",
+        "800": "Mukta-ExtraBold.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 47.5,
@@ -1965,8 +2425,16 @@
         "wght"
       ],
       "font_file": "NotoSans[wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "NotoSans[wdth,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 85.3,
@@ -2003,8 +2471,16 @@
         "wght"
       ],
       "font_file": "Cabin[wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Cabin[wdth,wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 72.4,
@@ -2038,8 +2514,32 @@
       ],
       "axes": [],
       "font_file": "Barlow-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": true,
+      "weight_min": 100,
+      "weight_max": 900,
+      "available_weights": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "weight_files": {
+        "100": "Barlow-Thin.ttf",
+        "200": "Barlow-ExtraLight.ttf",
+        "300": "Barlow-Light.ttf",
+        "400": "Barlow-Regular.ttf",
+        "500": "Barlow-Medium.ttf",
+        "600": "Barlow-SemiBold.ttf",
+        "700": "Barlow-Bold.ttf",
+        "800": "Barlow-ExtraBold.ttf",
+        "900": "Barlow-Black.ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 41.8,
@@ -2081,8 +2581,16 @@
         "wght"
       ],
       "font_file": "Commissioner[FLAR,VOLM,slnt,wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Commissioner[FLAR,VOLM,slnt,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 181.6,
@@ -2120,8 +2628,16 @@
         "wght"
       ],
       "font_file": "ReadexPro[HEXP,wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 160,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "ReadexPro[HEXP,wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 78.6,
@@ -2154,8 +2670,18 @@
       ],
       "axes": [],
       "font_file": "AtkinsonHyperlegible-Regular.ttf",
+      "is_variable": false,
+      "has_italic": true,
       "weight_min": 400,
-      "weight_max": 400,
+      "weight_max": 700,
+      "available_weights": [
+        400,
+        700
+      ],
+      "weight_files": {
+        "400": "AtkinsonHyperlegible-Regular.ttf",
+        "700": "AtkinsonHyperlegible-Bold.ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 33.0,
@@ -2193,8 +2719,32 @@
       ],
       "axes": [],
       "font_file": "FiraSans-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": true,
+      "weight_min": 100,
+      "weight_max": 900,
+      "available_weights": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "weight_files": {
+        "100": "FiraSans-Thin.ttf",
+        "200": "FiraSans-ExtraLight.ttf",
+        "300": "FiraSans-Light.ttf",
+        "400": "FiraSans-Regular.ttf",
+        "500": "FiraSans-Medium.ttf",
+        "600": "FiraSans-SemiBold.ttf",
+        "700": "FiraSans-Bold.ttf",
+        "800": "FiraSans-ExtraBold.ttf",
+        "900": "FiraSans-Black.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 49.5,
@@ -2234,8 +2784,16 @@
         "wght"
       ],
       "font_file": "SourceSans3[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 200,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "SourceSans3[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 51.4,
@@ -2272,8 +2830,16 @@
         "wght"
       ],
       "font_file": "PlayfairDisplay[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "PlayfairDisplay[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 71.8,
@@ -2311,8 +2877,16 @@
         "wght"
       ],
       "font_file": "BodoniModa[opsz,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "BodoniModa[opsz,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 79.9,
@@ -2350,8 +2924,16 @@
         "wght"
       ],
       "font_file": "CormorantGaramond[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 300,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "CormorantGaramond[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 84.9,
@@ -2389,8 +2971,16 @@
         "wght"
       ],
       "font_file": "Cormorant[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 300,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Cormorant[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 66.5,
@@ -2425,8 +3015,16 @@
         "wght"
       ],
       "font_file": "Cinzel[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Cinzel[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 51.3,
@@ -2461,8 +3059,16 @@
       ],
       "axes": [],
       "font_file": "Prata-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Prata-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 39.0,
@@ -2495,8 +3101,16 @@
       ],
       "axes": [],
       "font_file": "DMSerifDisplay-Regular.ttf",
+      "is_variable": false,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "DMSerifDisplay-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 50.5,
@@ -2529,8 +3143,16 @@
       ],
       "axes": [],
       "font_file": "DMSerifText-Regular.ttf",
+      "is_variable": false,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "DMSerifText-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 52.0,
@@ -2569,8 +3191,16 @@
         "wght"
       ],
       "font_file": "Fraunces[SOFT,WONK,opsz,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Fraunces[SOFT,WONK,opsz,wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 179.0,
@@ -2603,8 +3233,16 @@
       ],
       "axes": [],
       "font_file": "InstrumentSerif-Regular.ttf",
+      "is_variable": false,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "InstrumentSerif-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 43.5,
@@ -2641,8 +3279,16 @@
         "wght"
       ],
       "font_file": "Newsreader[opsz,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 200,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Newsreader[opsz,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 201.8,
@@ -2677,8 +3323,16 @@
         "wght"
       ],
       "font_file": "LibreBaskerville[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "LibreBaskerville[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 62.5,
@@ -2718,8 +3372,16 @@
         "wght"
       ],
       "font_file": "Lora[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Lora[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 63.3,
@@ -2759,8 +3421,16 @@
         "wght"
       ],
       "font_file": "Merriweather[opsz,wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 300,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Merriweather[opsz,wdth,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 543.6,
@@ -2800,8 +3470,16 @@
         "wght"
       ],
       "font_file": "EBGaramond[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "EBGaramond[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 81.8,
@@ -2837,8 +3515,16 @@
         "wght"
       ],
       "font_file": "CrimsonPro[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 200,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "CrimsonPro[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 95.6,
@@ -2874,8 +3560,28 @@
       ],
       "axes": [],
       "font_file": "Spectral-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": true,
+      "weight_min": 200,
+      "weight_max": 800,
+      "available_weights": [
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "weight_files": {
+        "200": "Spectral-ExtraLight.ttf",
+        "300": "Spectral-Light.ttf",
+        "400": "Spectral-Regular.ttf",
+        "500": "Spectral-Medium.ttf",
+        "600": "Spectral-SemiBold.ttf",
+        "700": "Spectral-Bold.ttf",
+        "800": "Spectral-ExtraBold.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 48.2,
@@ -2914,8 +3620,16 @@
         "wght"
       ],
       "font_file": "Vollkorn[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Vollkorn[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 75.8,
@@ -2953,8 +3667,16 @@
         "wght"
       ],
       "font_file": "Bitter[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Bitter[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 64.7,
@@ -2994,8 +3716,16 @@
         "wght"
       ],
       "font_file": "Alegreya[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Alegreya[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 64.6,
@@ -3030,8 +3760,16 @@
         "wght"
       ],
       "font_file": "Castoro[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Castoro[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 54.1,
@@ -3064,8 +3802,16 @@
       ],
       "axes": [],
       "font_file": "Marcellus-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Marcellus-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 28.7,
@@ -3098,8 +3844,16 @@
       ],
       "axes": [],
       "font_file": "GildaDisplay-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "GildaDisplay-Regular.ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 38.9,
@@ -3135,8 +3889,16 @@
       ],
       "axes": [],
       "font_file": "YesevaOne-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "YesevaOne-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 37.2,
@@ -3169,8 +3931,16 @@
       ],
       "axes": [],
       "font_file": "AbrilFatface-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "AbrilFatface-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 30.0,
@@ -3204,8 +3974,16 @@
       ],
       "axes": [],
       "font_file": "Gloock-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Gloock-Regular.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 53.6,
@@ -3238,8 +4016,16 @@
       ],
       "axes": [],
       "font_file": "YoungSerif-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "YoungSerif-Regular.ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 56.9,
@@ -3278,8 +4064,16 @@
         "wght"
       ],
       "font_file": "Brygada1918[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Brygada1918[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 42.4,
@@ -3320,8 +4114,16 @@
         "wght"
       ],
       "font_file": "Piazzolla[opsz,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Piazzolla[opsz,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 80.5,
@@ -3354,8 +4156,24 @@
       ],
       "axes": [],
       "font_file": "ZillaSlab-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": true,
+      "weight_min": 300,
+      "weight_max": 700,
+      "available_weights": [
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "weight_files": {
+        "300": "ZillaSlab-Light.ttf",
+        "400": "ZillaSlab-Regular.ttf",
+        "500": "ZillaSlab-Medium.ttf",
+        "600": "ZillaSlab-SemiBold.ttf",
+        "700": "ZillaSlab-Bold.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 60.4,
@@ -3387,8 +4205,18 @@
       ],
       "axes": [],
       "font_file": "Arvo-Regular.ttf",
+      "is_variable": false,
+      "has_italic": true,
       "weight_min": 400,
-      "weight_max": 400,
+      "weight_max": 700,
+      "available_weights": [
+        400,
+        700
+      ],
+      "weight_files": {
+        "400": "Arvo-Regular.ttf",
+        "700": "Arvo-Bold.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 35.5,
@@ -3428,8 +4256,16 @@
         "wght"
       ],
       "font_file": "RobotoSlab[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "RobotoSlab[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 48.6,
@@ -3465,8 +4301,28 @@
       ],
       "axes": [],
       "font_file": "IBMPlexSerif-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": true,
+      "weight_min": 100,
+      "weight_max": 700,
+      "available_weights": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "weight_files": {
+        "100": "IBMPlexSerif-Thin.ttf",
+        "200": "IBMPlexSerif-ExtraLight.ttf",
+        "300": "IBMPlexSerif-Light.ttf",
+        "400": "IBMPlexSerif-Regular.ttf",
+        "500": "IBMPlexSerif-Medium.ttf",
+        "600": "IBMPlexSerif-SemiBold.ttf",
+        "700": "IBMPlexSerif-Bold.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 50.2,
@@ -3508,8 +4364,16 @@
         "wght"
       ],
       "font_file": "NotoSerif[wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "NotoSerif[wdth,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 104.5,
@@ -3545,8 +4409,16 @@
         "wght"
       ],
       "font_file": "Gelasio[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Gelasio[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 48.0,
@@ -3587,8 +4459,16 @@
         "wght"
       ],
       "font_file": "Literata[opsz,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 200,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Literata[opsz,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 184.3,
@@ -3624,8 +4504,16 @@
         "wght"
       ],
       "font_file": "Petrona[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Petrona[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 78.3,
@@ -3664,8 +4552,16 @@
         "wght"
       ],
       "font_file": "STIXTwoText[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "STIXTwoText[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 45.4,
@@ -3698,8 +4594,16 @@
       ],
       "axes": [],
       "font_file": "BebasNeue-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "BebasNeue-Regular.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 30.3,
@@ -3737,8 +4641,16 @@
         "wght"
       ],
       "font_file": "Oswald[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 200,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Oswald[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 48.2,
@@ -3772,8 +4684,16 @@
       ],
       "axes": [],
       "font_file": "Anton-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Anton-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 35.6,
@@ -3807,8 +4727,32 @@
       ],
       "axes": [],
       "font_file": "BarlowCondensed-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": true,
+      "weight_min": 100,
+      "weight_max": 900,
+      "available_weights": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "weight_files": {
+        "100": "BarlowCondensed-Thin.ttf",
+        "200": "BarlowCondensed-ExtraLight.ttf",
+        "300": "BarlowCondensed-Light.ttf",
+        "400": "BarlowCondensed-Regular.ttf",
+        "500": "BarlowCondensed-Medium.ttf",
+        "600": "BarlowCondensed-SemiBold.ttf",
+        "700": "BarlowCondensed-Bold.ttf",
+        "800": "BarlowCondensed-ExtraBold.ttf",
+        "900": "BarlowCondensed-Black.ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 40.7,
@@ -3841,8 +4785,16 @@
       ],
       "axes": [],
       "font_file": "ArchivoBlack-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "ArchivoBlack-Regular.ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 43.1,
@@ -3875,8 +4827,16 @@
       ],
       "axes": [],
       "font_file": "Righteous-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Righteous-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 27.7,
@@ -3912,8 +4872,16 @@
       ],
       "axes": [],
       "font_file": "Pacifico-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Pacifico-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 68.1,
@@ -3949,8 +4917,16 @@
       ],
       "axes": [],
       "font_file": "Lobster-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Lobster-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 94.5,
@@ -3987,8 +4963,16 @@
         "wght"
       ],
       "font_file": "Caveat[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Caveat[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 154.9,
@@ -4022,8 +5006,20 @@
       ],
       "axes": [],
       "font_file": "Kalam-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": false,
+      "weight_min": 300,
+      "weight_max": 700,
+      "available_weights": [
+        300,
+        400,
+        700
+      ],
+      "weight_files": {
+        "300": "Kalam-Light.ttf",
+        "400": "Kalam-Regular.ttf",
+        "700": "Kalam-Bold.ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 44.6,
@@ -4057,8 +5053,16 @@
       ],
       "axes": [],
       "font_file": "IndieFlower-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "IndieFlower-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 46.7,
@@ -4090,8 +5094,16 @@
       ],
       "axes": [],
       "font_file": "PermanentMarker-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "PermanentMarker-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 64.4,
@@ -4125,8 +5137,16 @@
       ],
       "axes": [],
       "font_file": "Bungee-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Bungee-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 33.5,
@@ -4160,8 +5180,16 @@
       ],
       "axes": [],
       "font_file": "BagelFatOne-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "BagelFatOne-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 46.4,
@@ -4198,8 +5226,16 @@
       ],
       "axes": [],
       "font_file": "DelaGothicOne-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "DelaGothicOne-Regular.ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 24.5,
@@ -4235,8 +5271,16 @@
         "wght"
       ],
       "font_file": "Chivo[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Chivo[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 58.7,
@@ -4272,8 +5316,16 @@
         "wght"
       ],
       "font_file": "BigShouldersDisplay[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "BigShouldersDisplay[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 68.4,
@@ -4305,8 +5357,16 @@
       ],
       "axes": [],
       "font_file": "SixCaps.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "SixCaps.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 28.5,
@@ -4342,8 +5402,16 @@
         "wght"
       ],
       "font_file": "ArchivoNarrow[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "ArchivoNarrow[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 34.5,
@@ -4378,8 +5446,16 @@
       ],
       "axes": [],
       "font_file": "FjallaOne-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "FjallaOne-Regular.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 91.3,
@@ -4418,8 +5494,16 @@
         "wght"
       ],
       "font_file": "JetBrainsMono[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "JetBrainsMono[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 85.2,
@@ -4456,8 +5540,28 @@
       ],
       "axes": [],
       "font_file": "IBMPlexMono-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": true,
+      "weight_min": 100,
+      "weight_max": 700,
+      "available_weights": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700
+      ],
+      "weight_files": {
+        "100": "IBMPlexMono-Thin.ttf",
+        "200": "IBMPlexMono-ExtraLight.ttf",
+        "300": "IBMPlexMono-Light.ttf",
+        "400": "IBMPlexMono-Regular.ttf",
+        "500": "IBMPlexMono-Medium.ttf",
+        "600": "IBMPlexMono-SemiBold.ttf",
+        "700": "IBMPlexMono-Bold.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 34.5,
@@ -4491,8 +5595,18 @@
       ],
       "axes": [],
       "font_file": "SpaceMono-Regular.ttf",
+      "is_variable": false,
+      "has_italic": true,
       "weight_min": 400,
-      "weight_max": 400,
+      "weight_max": 700,
+      "available_weights": [
+        400,
+        700
+      ],
+      "weight_files": {
+        "400": "SpaceMono-Regular.ttf",
+        "700": "SpaceMono-Bold.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 35.3,
@@ -4532,8 +5646,16 @@
         "wght"
       ],
       "font_file": "FiraCode[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 300,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "FiraCode[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 68.9,
@@ -4572,8 +5694,16 @@
         "wght"
       ],
       "font_file": "RobotoMono[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "RobotoMono[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 45.9,
@@ -4606,8 +5736,20 @@
       ],
       "axes": [],
       "font_file": "DMMono-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": true,
+      "weight_min": 300,
+      "weight_max": 500,
+      "available_weights": [
+        300,
+        400,
+        500
+      ],
+      "weight_files": {
+        "300": "DMMono-Light.ttf",
+        "400": "DMMono-Regular.ttf",
+        "500": "DMMono-Medium.ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 29.1,
@@ -4644,8 +5786,16 @@
         "wght"
       ],
       "font_file": "Inconsolata[wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 200,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Inconsolata[wdth,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 129.6,
@@ -4685,8 +5835,16 @@
         "wght"
       ],
       "font_file": "SourceCodePro[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 200,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "SourceCodePro[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 33.4,
@@ -4724,8 +5882,16 @@
         "wght"
       ],
       "font_file": "OverpassMono[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 300,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "OverpassMono[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 35.6,
@@ -4760,8 +5926,16 @@
         "wght"
       ],
       "font_file": "AzeretMono[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "AzeretMono[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 41.9,
@@ -4800,8 +5974,16 @@
         "wght"
       ],
       "font_file": "GeistMono[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "GeistMono[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 36.0,
@@ -4836,8 +6018,16 @@
         "wght"
       ],
       "font_file": "RedHatMono[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 300,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "RedHatMono[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 37.7,
@@ -4871,8 +6061,16 @@
       ],
       "axes": [],
       "font_file": "FragmentMono-Regular.ttf",
+      "is_variable": false,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "FragmentMono-Regular.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 61.5,
@@ -4910,8 +6108,16 @@
         "wght"
       ],
       "font_file": "MartianMono[wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 100,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "MartianMono[wdth,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 69.6,
@@ -4954,8 +6160,16 @@
         "wght"
       ],
       "font_file": "Roboto[wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Roboto[wdth,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 99.4,
@@ -4999,8 +6213,16 @@
         "wght"
       ],
       "font_file": "OpenSans[wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 300,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "OpenSans[wdth,wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 116.0,
@@ -5038,8 +6260,32 @@
       ],
       "axes": [],
       "font_file": "Lato-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": true,
+      "weight_min": 100,
+      "weight_max": 900,
+      "available_weights": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "weight_files": {
+        "100": "Lato-Thin.ttf",
+        "200": "Lato-ExtraLight.ttf",
+        "300": "Lato-Light.ttf",
+        "400": "Lato-Regular.ttf",
+        "500": "Lato-Medium.ttf",
+        "600": "Lato-SemiBold.ttf",
+        "700": "Lato-Bold.ttf",
+        "800": "Lato-ExtraBold.ttf",
+        "900": "Lato-Black.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 68.9,
@@ -5073,8 +6319,32 @@
       ],
       "axes": [],
       "font_file": "Poppins-Regular.ttf",
-      "weight_min": 400,
-      "weight_max": 400,
+      "is_variable": false,
+      "has_italic": true,
+      "weight_min": 100,
+      "weight_max": 900,
+      "available_weights": [
+        100,
+        200,
+        300,
+        400,
+        500,
+        600,
+        700,
+        800,
+        900
+      ],
+      "weight_files": {
+        "100": "Poppins-Thin.ttf",
+        "200": "Poppins-ExtraLight.ttf",
+        "300": "Poppins-Light.ttf",
+        "400": "Poppins-Regular.ttf",
+        "500": "Poppins-Medium.ttf",
+        "600": "Poppins-SemiBold.ttf",
+        "700": "Poppins-Bold.ttf",
+        "800": "Poppins-ExtraBold.ttf",
+        "900": "Poppins-Black.ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 15.1,
@@ -5112,8 +6382,16 @@
         "wght"
       ],
       "font_file": "Montserrat[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Montserrat[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 80.8,
@@ -5145,8 +6423,16 @@
       ],
       "axes": [],
       "font_file": "Acme-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Acme-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 18.2,
@@ -5185,8 +6471,16 @@
         "wght"
       ],
       "font_file": "AdventPro[wdth,wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 900,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "AdventPro[wdth,wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 95.4,
@@ -5218,8 +6512,16 @@
       ],
       "axes": [],
       "font_file": "Aldrich-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Aldrich-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 42.3,
@@ -5251,8 +6553,16 @@
       ],
       "axes": [],
       "font_file": "AllertaStencil-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "AllertaStencil-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 15.1,
@@ -5284,8 +6594,16 @@
       ],
       "axes": [],
       "font_file": "Amethysta-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Amethysta-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 57.4,
@@ -5320,8 +6638,18 @@
       ],
       "axes": [],
       "font_file": "AnonymousPro-Regular.ttf",
+      "is_variable": false,
+      "has_italic": true,
       "weight_min": 400,
-      "weight_max": 400,
+      "weight_max": 700,
+      "available_weights": [
+        400,
+        700
+      ],
+      "weight_files": {
+        "400": "AnonymousPro-Regular.ttf",
+        "700": "AnonymousPro-Bold.ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 50.0,
@@ -5362,8 +6690,16 @@
         "wght"
       ],
       "font_file": "Arimo[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 400,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Arimo[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 28.9,
@@ -5397,8 +6733,16 @@
       ],
       "axes": [],
       "font_file": "Arizonia-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Arizonia-Regular.ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 64.1,
@@ -5432,8 +6776,22 @@
       ],
       "axes": [],
       "font_file": "CabinCondensed-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
-      "weight_max": 400,
+      "weight_max": 700,
+      "available_weights": [
+        400,
+        500,
+        600,
+        700
+      ],
+      "weight_files": {
+        "400": "CabinCondensed-Regular.ttf",
+        "500": "CabinCondensed-Medium.ttf",
+        "600": "CabinCondensed-SemiBold.ttf",
+        "700": "CabinCondensed-Bold.ttf"
+      },
       "has_tnum": false,
       "has_inr": true,
       "woff2_latin_kb": 40.6,
@@ -5465,8 +6823,16 @@
       ],
       "axes": [],
       "font_file": "Copse-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
       "weight_max": 400,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Copse-Regular.ttf"
+      },
       "has_tnum": true,
       "has_inr": false,
       "woff2_latin_kb": 58.7,
@@ -5502,8 +6868,16 @@
         "wght"
       ],
       "font_file": "Dosis[wght].ttf",
+      "is_variable": true,
+      "has_italic": false,
       "weight_min": 200,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "Dosis[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 57.1,
@@ -5537,8 +6911,16 @@
         "wght"
       ],
       "font_file": "JosefinSlab[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 100,
       "weight_max": 700,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "JosefinSlab[wght].ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 44.9,
@@ -5574,8 +6956,16 @@
         "wght"
       ],
       "font_file": "MerriweatherSans[wght].ttf",
+      "is_variable": true,
+      "has_italic": true,
       "weight_min": 300,
       "weight_max": 800,
+      "available_weights": [
+        400
+      ],
+      "weight_files": {
+        "400": "MerriweatherSans[wght].ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 77.0,
@@ -5609,8 +6999,20 @@
       ],
       "axes": [],
       "font_file": "Nobile-Regular.ttf",
+      "is_variable": false,
+      "has_italic": true,
       "weight_min": 400,
-      "weight_max": 400,
+      "weight_max": 700,
+      "available_weights": [
+        400,
+        500,
+        700
+      ],
+      "weight_files": {
+        "400": "Nobile-Regular.ttf",
+        "500": "Nobile-Medium.ttf",
+        "700": "Nobile-Bold.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 39.6,
@@ -5645,8 +7047,18 @@
       ],
       "axes": [],
       "font_file": "PT_Sans-Web-Regular.ttf",
+      "is_variable": false,
+      "has_italic": true,
       "weight_min": 400,
-      "weight_max": 400,
+      "weight_max": 700,
+      "available_weights": [
+        400,
+        700
+      ],
+      "weight_files": {
+        "400": "PT_Sans-Web-Regular.ttf",
+        "700": "PT_Sans-Web-Bold.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 101.8,
@@ -5681,8 +7093,18 @@
       ],
       "axes": [],
       "font_file": "PT_Serif-Web-Regular.ttf",
+      "is_variable": false,
+      "has_italic": true,
       "weight_min": 400,
-      "weight_max": 400,
+      "weight_max": 700,
+      "available_weights": [
+        400,
+        700
+      ],
+      "weight_files": {
+        "400": "PT_Serif-Web-Regular.ttf",
+        "700": "PT_Serif-Web-Bold.ttf"
+      },
       "has_tnum": true,
       "has_inr": true,
       "woff2_latin_kb": 75.2,
@@ -5715,8 +7137,18 @@
       ],
       "axes": [],
       "font_file": "Quattrocento-Regular.ttf",
+      "is_variable": false,
+      "has_italic": false,
       "weight_min": 400,
-      "weight_max": 400,
+      "weight_max": 700,
+      "available_weights": [
+        400,
+        700
+      ],
+      "weight_files": {
+        "400": "Quattrocento-Regular.ttf",
+        "700": "Quattrocento-Bold.ttf"
+      },
       "has_tnum": false,
       "has_inr": false,
       "woff2_latin_kb": 122.0,

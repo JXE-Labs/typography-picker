@@ -30,6 +30,7 @@ DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__
 MOOD_VOCAB_PATH = os.path.join(DATA_DIR, "mood_vocab.json")
 
 GENERIC_DEFAULTS = {"roboto", "open sans", "lato", "poppins", "montserrat"}
+AXES = ("pleasure", "arousal", "dominance", "sharpness")
 
 
 @dataclass(frozen=True)
@@ -92,9 +93,46 @@ def pad_distance(a: MoodVector, b: MoodVector) -> float:
     )
 
 
+def pad_delta(font_vec: MoodVector, target: MoodVector) -> dict[str, Any]:
+    """Signed per-axis drift (font - target) plus largest-magnitude mismatch."""
+    diffs = {
+        "pleasure": round(font_vec.pleasure - target.pleasure, 3),
+        "arousal": round(font_vec.arousal - target.arousal, 3),
+        "dominance": round(font_vec.dominance - target.dominance, 3),
+        "sharpness": round(font_vec.sharpness - target.sharpness, 3),
+    }
+    worst_axis = max(AXES, key=lambda ax: abs(diffs[ax]))
+    return {**diffs, "worst_axis": worst_axis, "worst_delta": diffs[worst_axis]}
+
+
 def similarity_score(dist: float) -> float:
     """Convert 4D PAD+SHARP Euclidean distance (0..4) into a 0..100 fit score."""
     return round(max(0.0, min(100.0, 100.0 * (1.0 - dist / 2.6))), 1)
+
+
+def supports_weight(entry: dict[str, Any], weight: int) -> bool:
+    """True when font genuinely provides `weight` (variable range or static file)."""
+    if entry.get("is_variable") or "wght" in entry.get("axes", []):
+        return int(entry.get("weight_min", 400)) <= weight <= int(entry.get("weight_max", 400))
+    avail = entry.get("available_weights")
+    if avail:
+        return weight in avail
+    return int(entry.get("weight_min", 400)) <= weight <= int(entry.get("weight_max", 400))
+
+
+def contrast_basis(heading: dict[str, Any], body: dict[str, Any]) -> str:
+    """Classify why heading and body create visual hierarchy (or warn if weak)."""
+    if heading.get("category") != body.get("category"):
+        return "category"
+    if "wdth" in heading.get("axes", []):
+        return "variable_width"
+    h_sc = heading["geometry"].get("stroke_contrast", 1.2)
+    b_sc = body["geometry"].get("stroke_contrast", 1.2)
+    if max(h_sc, b_sc) / max(min(h_sc, b_sc), 1.0) >= 1.25:
+        return "stroke_contrast"
+    if supports_weight(heading, 700) and supports_weight(body, 400):
+        return "weight_range"
+    return "low_contrast"
 
 
 def _clamp(v: float, lo: float = -1.0, hi: float = 1.0) -> float:
@@ -102,11 +140,7 @@ def _clamp(v: float, lo: float = -1.0, hi: float = 1.0) -> float:
 
 
 def heuristic_pad_from_geometry(geom: dict[str, Any], category: str) -> MoodVector:
-    """Psychophysics-grounded fallback prior when no O'Donovan override exists.
-
-    Used as the base line and compared against calibrated ridge regression in
-    `build_fonts.py`. All inputs are measured directly from font outlines.
-    """
+    """Psychophysics-grounded fallback prior when no O'Donovan override exists."""
     xh = geom.get("x_height_ratio", 0.50)
     wr = geom.get("width_ratio", 0.52)
     cr = geom.get("curve_ratio", 0.50)
@@ -119,7 +153,6 @@ def heuristic_pad_from_geometry(geom: dict[str, Any], category: str) -> MoodVect
     is_mono = 1.0 if cat == "MONOSPACE" else 0.0
     is_hw = 1.0 if cat == "HANDWRITING" else 0.0
 
-    # Norm around typical web sans values.
     xh_n = (xh - 0.50) / 0.08
     wr_n = (wr - 0.52) / 0.10
     cr_n = (cr - 0.50) / 0.22
@@ -168,7 +201,7 @@ def fit_ridge(x_rows: list[list[float]], y_vals: list[float], lam: float = 2.0) 
             xty[i] += x[i] * y
             for j in range(p):
                 xtx[i][j] += x[i] * x[j]
-    for i in range(p - 1):  # do not penalize intercept
+    for i in range(p - 1):
         xtx[i][i] += lam
     return _solve_linear(xtx, xty)
 
@@ -190,7 +223,7 @@ def feature_vector(geom: dict[str, Any], category: str) -> list[float]:
         1.0 if cat == "DISPLAY" else 0.0,
         1.0 if cat == "MONOSPACE" else 0.0,
         1.0 if cat == "HANDWRITING" else 0.0,
-        1.0,  # intercept
+        1.0,
     ]
 
 
@@ -211,16 +244,26 @@ class TypeEmotionModel:
         entry: dict[str, Any],
         role: str | None = None,
         category: str | None = None,
+        exclude_categories: list[str] | None = None,
+        exclude_families: list[str] | None = None,
         subsets: list[str] | None = None,
         max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
+        require_weights: list[int] | None = None,
         include_common: bool = False,
     ) -> bool:
         if not include_common and entry.get("is_generic_default"):
             return False
-        if category and entry.get("category", "").upper() != category.upper():
+        cat = entry.get("category", "").upper()
+        if category and cat != category.upper():
             return False
+        if exclude_categories and cat in {c.upper() for c in exclude_categories}:
+            return False
+        if exclude_families:
+            banned = {n.strip().lower() for n in exclude_families}
+            if entry["family"].lower() in banned or entry.get("slug", "").lower() in banned:
+                return False
         if subsets:
             have = {s.lower() for s in entry.get("subsets", [])}
             if any(s.lower() not in have for s in subsets):
@@ -231,17 +274,19 @@ class TypeEmotionModel:
             return False
         if require_inr and not entry.get("has_inr"):
             return False
+        if require_weights and any(not supports_weight(entry, w) for w in require_weights):
+            return False
         if role == "body":
             g = entry["geometry"]
-            if entry["category"] in ("DISPLAY", "HANDWRITING", "MONOSPACE"):
+            if cat in ("DISPLAY", "HANDWRITING", "MONOSPACE"):
                 return False
             if g["x_height_ratio"] < 0.45 or g["stroke_contrast"] > 2.4:
                 return False
         elif role == "mono":
-            if entry["category"] != "MONOSPACE":
+            if cat != "MONOSPACE":
                 return False
         elif role == "heading":
-            if entry["category"] == "MONOSPACE":
+            if cat == "MONOSPACE":
                 return False
         return True
 
@@ -257,40 +302,57 @@ class TypeEmotionModel:
         target: MoodVector,
         role: str | None = None,
         category: str | None = None,
+        exclude_categories: list[str] | None = None,
+        exclude_families: list[str] | None = None,
         subsets: list[str] | None = None,
         max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
+        require_weights: list[int] | None = None,
         include_common: bool = False,
         limit: int = 10,
     ) -> list[dict[str, Any]]:
         scored = []
         for entry in self.fonts:
             if not self._eligible(
-                entry, role, category, subsets, max_kb, require_tnum, require_inr, include_common
+                entry,
+                role=role,
+                category=category,
+                exclude_categories=exclude_categories,
+                exclude_families=exclude_families,
+                subsets=subsets,
+                max_kb=max_kb,
+                require_tnum=require_tnum,
+                require_inr=require_inr,
+                require_weights=require_weights,
+                include_common=include_common,
             ):
                 continue
-            d = pad_distance(self._vec(entry), target)
-            scored.append({"score": similarity_score(d), "distance": round(d, 3), "font": entry})
+            vec = self._vec(entry)
+            d = pad_distance(vec, target)
+            scored.append({
+                "score": similarity_score(d),
+                "distance": round(d, 3),
+                "delta": pad_delta(vec, target),
+                "font": entry,
+            })
         scored.sort(key=lambda x: x["distance"])
         return scored[:limit]
 
     def pair_body(
         self,
         heading: dict[str, Any],
+        exclude_categories: list[str] | None = None,
+        exclude_families: list[str] | None = None,
         subsets: list[str] | None = None,
         max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
+        require_weights: list[int] | None = None,
         include_common: bool = False,
         limit: int = 5,
     ) -> list[dict[str, Any]]:
-        """Pair a calm, high-legibility body font to a chosen heading font.
-
-        Harmony in proportion (x-height within ±0.07), contrast in role
-        (distinct family, calmer stroke contrast / category when heading is
-        display/serif/handwriting).
-        """
+        """Pair a calm, high-legibility body font with genuine heading contrast."""
         h_xh = heading["geometry"]["x_height_ratio"]
         h_cat = heading["category"]
         h_vec = self._vec(heading)
@@ -299,36 +361,95 @@ class TypeEmotionModel:
             if entry["family"] == heading["family"]:
                 continue
             if not self._eligible(
-                entry, "body", None, subsets, max_kb, require_tnum, require_inr, include_common
+                entry,
+                role="body",
+                exclude_categories=exclude_categories,
+                exclude_families=exclude_families,
+                subsets=subsets,
+                max_kb=max_kb,
+                require_tnum=require_tnum,
+                require_inr=require_inr,
+                require_weights=require_weights,
+                include_common=include_common,
             ):
                 continue
             b_xh = entry["geometry"]["x_height_ratio"]
             xh_gap = abs(h_xh - b_xh)
-            # Prefer matching x-height, low arousal, sans-serif readability for UI body copy,
-            # and category contrast when heading is a serif/display/handwriting font.
-            cat_bonus = -0.18 if (entry["category"] != h_cat and h_cat != "SANS_SERIF") else (
-                -0.08 if entry["category"] == "SANS_SERIF" else 0.14
-            )
-            kb_pen = max(0.0, entry.get("woff2_latin_kb", 0.0) - 90.0) * 0.003
+            basis = contrast_basis(heading, entry)
+            # Reward real visual separation; heavily penalize lookalike sans-sans pairs.
+            if basis == "category":
+                contrast_adj = -0.22 if h_cat != "SANS_SERIF" else -0.14
+            elif basis == "variable_width":
+                contrast_adj = -0.10
+            elif basis == "stroke_contrast":
+                contrast_adj = -0.08
+            elif basis == "weight_range":
+                contrast_adj = 0.04
+            else:
+                contrast_adj = 0.38
+            kb_pen = max(0.0, entry.get("woff2_latin_kb", 0.0) - 90.0) * 0.002
             arousal_pen = max(0.0, self._vec(entry).arousal - 0.15) * 0.6
-            mood_d = pad_distance(self._vec(entry), h_vec) * 0.35
-            total_d = xh_gap * 6.0 + arousal_pen + mood_d + cat_bonus + kb_pen
+            mood_d = pad_distance(self._vec(entry), h_vec) * 0.30
+            total_d = xh_gap * 6.0 + arousal_pen + mood_d + contrast_adj + kb_pen
             candidates.append({
                 "score": similarity_score(max(0.0, total_d)),
                 "xh_gap": round(xh_gap, 3),
+                "contrast_basis": basis,
                 "font": entry,
             })
         candidates.sort(key=lambda x: -x["score"])
         return candidates[:limit]
 
-    def pick_pairs(
+    def pick_single_family(
         self,
         target: MoodVector,
         category: str | None = None,
+        exclude_categories: list[str] | None = None,
+        exclude_families: list[str] | None = None,
         subsets: list[str] | None = None,
         max_kb: float | None = None,
         require_tnum: bool = False,
         require_inr: bool = False,
+        require_weights: list[int] | None = None,
+        include_common: bool = False,
+        limit: int = 5,
+    ) -> list[dict[str, Any]]:
+        """Rank self-sufficient families covering both body (400) and heading (600/700)."""
+        req = sorted(set((require_weights or []) + [400, 700]))
+        ranked = self.rank(
+            target,
+            role="body",
+            category=category,
+            exclude_categories=exclude_categories,
+            exclude_families=exclude_families,
+            subsets=subsets,
+            max_kb=max_kb,
+            require_tnum=require_tnum,
+            require_inr=require_inr,
+            require_weights=req,
+            include_common=include_common,
+            limit=max(limit * 3, 20),
+        )
+        # Prefer families with variable wdth axis (gives true display/body contrast in 1 file).
+        for r in ranked:
+            r["contrast_basis"] = "variable_width" if "wdth" in r["font"].get("axes", []) else "weight_range"
+            r["_sort"] = r["distance"] - (0.08 if r["contrast_basis"] == "variable_width" else 0.0)
+        ranked.sort(key=lambda x: x["_sort"])
+        for r in ranked:
+            r.pop("_sort", None)
+        return ranked[:limit]
+
+    def pick_pairs(
+        self,
+        target: MoodVector,
+        category: str | None = None,
+        exclude_categories: list[str] | None = None,
+        exclude_families: list[str] | None = None,
+        subsets: list[str] | None = None,
+        max_kb: float | None = None,
+        require_tnum: bool = False,
+        require_inr: bool = False,
+        require_weights: list[int] | None = None,
         include_common: bool = False,
         limit: int = 5,
     ) -> list[dict[str, Any]]:
@@ -336,19 +457,24 @@ class TypeEmotionModel:
             target,
             role="heading",
             category=category,
+            exclude_categories=exclude_categories,
+            exclude_families=exclude_families,
             subsets=subsets,
             max_kb=max_kb,
             require_inr=require_inr,
+            require_weights=require_weights,
             include_common=include_common,
             limit=limit,
         )
         monos = self.rank(
             target,
             role="mono",
+            exclude_families=exclude_families,
             subsets=subsets,
             max_kb=max_kb,
             require_tnum=True,
             require_inr=require_inr,
+            require_weights=require_weights,
             include_common=True,
             limit=1,
         )
@@ -357,10 +483,13 @@ class TypeEmotionModel:
         for h in headings:
             bodies = self.pair_body(
                 h["font"],
+                exclude_categories=exclude_categories,
+                exclude_families=exclude_families,
                 subsets=subsets,
                 max_kb=max_kb,
                 require_tnum=require_tnum,
                 require_inr=require_inr,
+                require_weights=require_weights,
                 include_common=include_common,
                 limit=1,
             )
@@ -373,8 +502,10 @@ class TypeEmotionModel:
             out.append({
                 "heading": h["font"],
                 "heading_score": h["score"],
+                "heading_delta": h["delta"],
                 "body": body_pick,
                 "body_xh_gap": bodies[0]["xh_gap"] if bodies else None,
+                "contrast_basis": bodies[0]["contrast_basis"] if bodies else None,
                 "mono": mono_pick,
                 "est_pair_woff2_kb": total_kb,
             })

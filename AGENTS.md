@@ -42,16 +42,21 @@ uv run --directory <path/to/typography-picker> python src/pick_font.py --mood "w
 | --- | --- | --- |
 | `--list-moods` | off | Print all 27 canonical `PAD + SHARP` terms and exit `0` (supports `--json`). |
 | `--info` | none | Inspect one font's full measured record (supports `--json`). |
-| `--export-woff2` | none | Subset font to `latin + ₹` `.woff2` + emit `@font-face` CSS (`--out <dir>`; requires `--extra build`). |
+| `--export-woff2` | none | Subset font to `latin + ₹` `.woff2` + emit `@font-face` CSS (`--out <dir>`; supports `--weight`; requires `--extra build`). |
+| `--weight` | none | Specific static weight for `--export-woff2` (e.g. `--weight 500` exports `IBMPlexMono-Medium.ttf`). |
 | `--mood` | `neutral` | Comma/`+`-separated canonical terms (repeat to weight) **or** raw `pad=P,A,D`. |
 | `--role` | none | Filter single-font ranking: `heading` / `body` / `mono`. |
 | `--category` | none | Filter `SANS_SERIF` / `SERIF` / `DISPLAY` / `HANDWRITING` / `MONOSPACE`. |
+| `--exclude-category` | `[]` | Ban category (repeatable/CSV, e.g. `--exclude-category SANS_SERIF`). |
+| `--exclude-family` | `[]` | Ban family name or slug (repeatable/CSV, anti-clone filter). |
 | `--subset` | `[]` | Require script subset (repeatable, e.g. `--subset devanagari`). |
 | `--max-kb` | none | Max `woff2_latin_kb` per family. |
-| `--pair` | off | Return Heading + Body + Mono pairings with `Δxh` and `est_pair_woff2_kb`. |
-| `--pair-with` | none | Find calm, x-height-matched body fonts for an existing heading family. |
+| `--pair` | off | Return Heading + Body + Mono pairings with `Δxh`, `contrast_basis`, `heading_delta`, and `est_pair_woff2_kb`. |
+| `--single-family` | off | Return self-sufficient 1-family systems covering `400` + `700` (prefers `wdth` variable fonts). |
+| `--pair-with` | none | Find calm, contrasting, x-height-matched body fonts for an existing heading family. |
 | `--require-tnum` | off | Require tabular numerals (`GSUB` `tnum` **or** uniform `0–9` advance widths). |
 | `--require-inr` | off | Require `U+20B9` (`₹`) glyph in `cmap`. |
+| `--require-weight` | `[]` | Require genuine weight(s) (repeatable/CSV, e.g. `--require-weight 400,600`). |
 | `--include-common` | off | Include generic defaults (`Roboto`, `Open Sans`, `Lato`, `Poppins`, `Montserrat`). |
 | `--limit` | `5` | Max results. |
 | `--json` | off | Machine-readable JSON output. |
