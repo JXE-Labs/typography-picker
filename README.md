@@ -1,6 +1,6 @@
 # Typography Picker
 
-Empirical Google Fonts selector and pairing engine mapping the **same `27` canonical `PAD + SHARP` coordinates** used by `sanzo-wada-colors` and `brandname-generator` onto **`153` free OFL / Apache Google Fonts** — measured directly from `.ttf` outlines via `fonttools` and calibrated against **O'Donovan et al. (2014)**.
+Empirical Google Fonts selector and pairing engine mapping the **same `27` canonical `PAD + SHARP` coordinates** used by `sanzo-wada-colors` and `brandname-generator` onto **`2,049` free OFL / Apache / UFL Google Fonts** — measured directly from `.ttf` outlines via `fonttools` and calibrated against **O'Donovan et al. (2014)**.
 
 - **Runtime:** Python stdlib only (`fonts.json` is static; zero network calls, zero external deps).
 - **Build step (one-time):** `uv` + `fonttools` + `brotli` (`--extra build`).
